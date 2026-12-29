@@ -1,0 +1,3927 @@
+fileFormatVersion: 2
+guid: 8fbf1eff29efb7a47ab1c9756832ff48
+ModelImporter:
+  serializedVersion: 23
+  fileIDToRecycleName:
+    100000: Arm.L
+    100002: Arm.R
+    100004: Armature
+    100006: Chest
+    100008: Female_Body_Feet
+    100010: Female_Body_Hand
+    100012: Female_Body_Head
+    100014: Female_Body_Legs
+    100016: Female_Body_Torso
+    100018: Finger1.L
+    100020: Finger1.R
+    100022: Finger2.L
+    100024: Finger2.L_end
+    100026: Finger2.R
+    100028: Finger2.R_end
+    100030: Fingers1.L
+    100032: Fingers1.R
+    100034: Fingers2.L
+    100036: Fingers2.L_end
+    100038: Fingers2.R
+    100040: Fingers2.R_end
+    100042: Foot.L
+    100044: Foot.R
+    100046: ForeArm.L
+    100048: ForeArm.R
+    100050: Hand.L
+    100052: Hand.R
+    100054: Head
+    100056: Head_end
+    100058: Hip
+    100060: //RootNode
+    100062: Leg.L
+    100064: Leg.R
+    100066: Male_Body_Feet
+    100068: Male_Body_Hand
+    100070: Male_Body_Head
+    100072: Male_Body_Legs
+    100074: Male_Body_Torso
+    100076: Neck
+    100078: Shoulder.L
+    100080: Shoulder.R
+    100082: Spine
+    100084: Thigh.L
+    100086: Thigh.R
+    100088: Thumb1.L
+    100090: Thumb1.R
+    100092: Thumb2.L
+    100094: Thumb2.R
+    100096: Thumb3.L
+    100098: Thumb3.L_end
+    100100: Thumb3.R
+    100102: Thumb3.R_end
+    100104: Toe.L
+    100106: Toe.L_end
+    100108: Toe.R
+    100110: Toe.R_end
+    100112: ReferenceMesh
+    100114: Armor1_Helmet
+    100116: Male_Feet_Armor1
+    100118: Male_Hands_Armor1
+    100120: Male_Legs_Armor1
+    100122: Male_Torso_Armor1
+    100124: Male_Torso_Armor1.001
+    100126: Male_Head_Armor1
+    100128: Mainhand_Longsword
+    100130: Hand_Main_Longsword
+    100132: Hand_Off_Armor1
+    100134: Male_Feet_Boots1
+    100136: Male_Legs_Gamberson
+    100138: Male_Torso_Gamberson
+    100140: Head_Helmet1
+    100142: Head_Helmet2
+    100144: Male_Hair_1
+    100146: Male_Hair_2
+    100148: Male_Eyebrow_1
+    100150: Male_Body_LeatherVest
+    100152: Male_Legs_LeatherPants
+    100154: Female_Hair_1
+    100156: Female_Legs_LeatherPants
+    100158: Female_Torso_LeatherVest
+    100160: Male_Torso_LeatherVest
+    100162: Female_Feet_Boots1
+    100164: Female_Torso_Armor1
+    100166: Head_Prospector
+    100168: Male_Legs_Prospector
+    100170: Male_Torso_Prospector
+    100172: Shoes
+    100174: Female_Legs_Prospector
+    100176: Female_Torso_Prospector
+    100178: Hand_Main_Pickaxe
+    100180: Hand_Main_PoleAxe
+    100182: Hand_Main_Spear
+    100184: Hand_Off_Bow
+    100186: Male_Feet_Armor2
+    100188: Male_Hands_Armor2
+    100190: Male_Head_Armor2
+    100192: Male_Legs_Armor2
+    100194: Male_Torso_Armor2
+    100196: Hood
+    100198: Male_Feet_Prospector
+    100200: Male_Legs_Robe1
+    100202: Male_Torso_Robe1
+    100204: Male_Hands_Gloves1
+    100206: Armor3
+    100208: Male_Feet_TabardBoots
+    100210: Male_Head_Hood1
+    100212: Male_Legs_Tabard1
+    100214: Male_Torso_Tabard1
+    100216: armour_body
+    100218: armour_boots
+    100220: armour_gauntlets
+    100222: armour_hoodie
+    100224: armour_mask
+    100226: armour_shoulder_pads
+    100228: black_armour
+    100230: builder_outfit1
+    100232: Male_Feet_Clothes3Boots
+    100234: Male_Legs_Clothes3
+    100236: Male_Torso_Clothes3
+    100238: Male_Feet_Lightarmor1
+    100240: Male_Hands_Lightarmor1
+    100242: Male_Head_Lightarmor1
+    100244: Male_Legs_Lightarmor1
+    100246: Male_Torso_Lightarmor1
+    100248: AFemale_Body_Feet
+    100250: AFemale_Body_Hand
+    100252: AFemale_Body_Head
+    100254: AFemale_Body_Head_old
+    100256: AFemale_Body_Legs
+    100258: AFemale_Body_Torso
+    100260: AFemale_Body_Torso_old
+    100262: AMale_Body_Feet
+    100264: AMale_Body_Hand
+    100266: AMale_Body_Head
+    100268: AMale_Body_Head_old
+    100270: AMale_Body_Legs
+    100272: AMale_Body_Neck
+    100274: AMale_Body_Torso
+    100276: AMale_Body_Torso_old
+    100278: dwarf_outfit
+    100280: fancy_outfit
+    100282: Female_Feet_Armor1
+    100284: Female_Feet_Armor2
+    100286: Female_Feet_Clothes3Boots
+    100288: Female_Feet_Lightarmor1
+    100290: Female_Feet_Prospector
+    100292: Female_Feet_TabardBoots
+    100294: Female_Legs_Armor1
+    100296: Female_Legs_Armor2
+    100298: Female_Legs_Clothes1
+    100300: Female_Legs_Clothes3
+    100302: Female_Legs_Gamberson
+    100304: Female_Legs_Lightarmor1
+    100306: Female_Legs_Robe1
+    100308: Female_Legs_Tabard1
+    100310: Female_Torso_Clothes1
+    100312: Female_Torso_Clothes3
+    100314: Female_Torso_Lightarmor1
+    100316: Hands_Armor1
+    100318: Hands_Armor2
+    100320: Hands_Gloves1
+    100322: Hands_Lightarmor1
+    100324: Head_Armor1
+    100326: Head_Armor2
+    100328: lumberjack.001
+    100330: Male_Legs_Clothes1
+    100332: Male_Torso_Clothes1
+    100334: monk_dress
+    100336: monk_hoodie
+    100338: Male_Legs_Monk
+    100340: Male_Torso_Monk
+    100342: AFemale_Body_Neck
+    100344: Female_Legs_Monk
+    100346: Female_Torso_Monk
+    100348: Female_Torso_Armor2
+    100350: Female_Torso_Gamberson
+    100352: Female_Torso_Robe1
+    100354: Female_Torso_Tabard1
+    100356: Male_Legs_Clothes2
+    100358: Male_Legs_Clothes4
+    100360: Male_Torso_Clothes2
+    100362: Male_Torso_Clothes4
+    100364: Female_Legs_Clothes4
+    100366: Female_Torso_Clothes4
+    100368: Head_Monk
+    100370: lumberjack.000
+    100372: AFemale_Body_Neck.001
+    100374: Female_Legs_Clothes5
+    100376: Female_Torso_Clothes5
+    100378: Male_Legs_Clothes5
+    100380: Male_Torso_Clothes5
+    100382: Back_CapeLace
+    100384: Back_CapeLaceHood
+    100386: Hair1
+    100388: Hair2
+    100390: Hair3
+    100392: Hair4
+    100394: Hair5
+    100396: Hair6
+    100398: Hemi
+    100400: Hemi.001
+    100402: Hand_Main_Crossbow
+    100404: Hand_Main_Dagger
+    100406: Hand_Main_halberd
+    100408: Hand_Main_Staff
+    100410: Hand_Main_Staff2
+    100412: Hand_Off_Bow2
+    100414: Hand_Off_Bow3
+    100416: Hand_Off_Shield1
+    100418: Hand_Off_Shield2
+    100420: Hand_Off_Shield3
+    100422: AFemale_Body_Head2
+    100424: AFemale_Body_Head3
+    100426: AFemale_Body_Head4
+    100428: AFemale_Body_Head5
+    100430: AMale_Body_Head2
+    100432: AMale_Body_Head3
+    100434: AMale_Body_Head4
+    100436: AMale_Body_Head5
+    100438: Hair5.001
+    100440: Hair7
+    100442: Hair8
+    100444: armour_silver
+    100446: helmet
+    100448: Male_Legs_PlateArmor1
+    100450: Male_Torso_PlateArmor1
+    100452: AMale_Body_Legs.001
+    100454: AMale_Body_Torso.001
+    100456: fur_outfit
+    100458: Male_Legs_LeatherArmor1
+    100460: Male_Torso_LeatherArmor1
+    100462: Female_Legs_ElfArmor
+    100464: Female_Legs_LeatherArmor1
+    100466: Female_Legs_PlateArmor1
+    100468: Female_Torso_ElfArmor
+    100470: Female_Torso_LeatherArmor1
+    100472: Female_Torso_PlateArmor1
+    100474: Male_Head_ElfArmor
+    100476: Male_Legs_ElfArmor
+    100478: Male_Torso_ElfArmor
+    100480: AMale_Body_Neck.001
+    100482: Female_Legs_Robe2
+    100484: Female_Torso_Robe2
+    100486: Head_Robe2
+    100488: Male_Legs_Robe2
+    100490: Male_Torso_Robe2
+    100492: Female_Legs_Robe3
+    100494: Female_Torso_Robe3
+    100496: Male_Legs_Robe3
+    100498: Male_Torso_Robe3
+    100500: Female_Legs_Robe4
+    100502: Female_Torso_Robe4
+    100504: Head_Robe4
+    100506: Male_Legs_Robe4
+    100508: Male_Torso_Robe4
+    100510: Head_Robe5
+    100512: Male_Legs_Robe5
+    100514: Male_Torso_Robe5
+    100516: Female_Legs_Robe5
+    100518: Female_Torso_Robe5
+    100520: Back_ElfQuiver
+    100522: Head_ElfArmor
+    100524: Hair10
+    100526: Hair11
+    100528: Hair12
+    100530: Hair13
+    100532: Hair9
+    100534: Female_dress_black_red
+    100536: Female_dress_blue
+    100538: Female_dress_red
+    100540: Female_dress_red_black
+    100542: Female_dress_white
+    100544: Female_dress_white_black
+    100546: Female_dress_white_brown
+    100548: Female_dress_white_red
+    100550: Female_Feet_LacedShoes
+    100552: Beard1
+    100554: Beard2
+    100556: Beard3
+    100558: Beard4
+    100560: Beard5
+    100562: Beard6
+    100564: Beard7
+    100566: Beard8
+    100568: Eyebrow_1
+    100570: Eyebrow_2
+    100572: Eyebrow_3
+    100574: Eyebrow_4
+    100576: Eyebrow_5
+    100578: Eyebrow_6
+    100580: Eyebrow_7
+    100582: Eyebrow_8
+    100584: Female_Legs_Clothes2
+    100586: Female_Torso_Clothes2
+    100588: Back_Quiver
+    100590: Hands_LeatherRobe
+    100592: Male_Feet_LeatherRobe
+    100594: Male_Head_LeatherRobe
+    100596: Male_Legs_LeatherRobe
+    100598: Male_Torso_LeatherRobe
+    100600: Female_Feet_LeatherRobe
+    100602: Female_Head_LeatherRobe
+    100604: Female_Legs_LeatherRobe
+    100606: Female_Torso_LeatherRobe
+    100608: Head_LeatherRobe
+    100610: Female_Hands_LeatherRobe
+    100612: Male_Hands_LeatherRobe
+    100614: Hand_Main_axe
+    100616: Hand_Main_broom
+    100618: Hand_Main_hammer
+    100620: Hand_Main_pitchfork
+    100622: Hand_Main_scythe
+    100624: Hand_Main_sickle
+    100626: Hand_Main_wooden_staff
+    100628: Beard10
+    100630: Beard9
+    100632: Cape1
+    100634: Cape2
+    100636: Cape3
+    100638: Back_Cape1
+    100640: Back_Cape2
+    100642: Back_Cape3
+    100644: Hair14
+    100646: Hair15
+    100648: Hair16
+    100650: Neck_AmuletTest
+    100652: Female_Legs_Samurai1
+    100654: Female_Legs_Samurai2
+    100656: Female_Torso_Samurai1
+    100658: Female_Torso_Samurai2
+    100660: Hand_Main_Katana
+    100662: Head_Samurai1
+    100664: Head_Samurai2
+    100666: Head_SamuraiMask
+    100668: Male_Legs_Samurai1
+    100670: Male_Legs_Samurai2
+    100672: Male_Torso_Samurai1
+    100674: Male_Torso_Samurai2
+    100676: Female_Feet_SamuraiSandal
+    100678: Male_Feet_SamuraiSandal
+    100680: Male_Feet_Sandal
+    100682: Female_Legs_Tunic
+    100684: Female_Legs_WorkerClothes
+    100686: Female_Torso_Tunic
+    100688: Female_Torso_WorkerClothes
+    100690: Male_Legs_Tunic
+    100692: Male_Legs_WorkerClothes
+    100694: Male_Torso_Tunic
+    100696: Male_Torso_WorkerClothes
+    100698: Female_Feet_Sandal
+    100700: Female_Legs_RomanArmor1
+    100702: Female_Legs_RomanArmor2
+    100704: Female_Legs_RomanRobe
+    100706: Female_Torso_RomanArmor1
+    100708: Female_Torso_RomanArmor2
+    100710: Female_Torso_RomanRobe
+    100712: Hand_Off_RomanShield
+    100714: Head_GladiatorHelmet
+    100716: Head_LeafCrown
+    100718: Head_RomanHelmet
+    100720: Head_RomanHelmet2
+    100722: Head_RomanHelmet3
+    100724: Male_Legs_RomanArmor1
+    100726: Male_Legs_RomanArmor2
+    100728: Male_Legs_RomanRobe
+    100730: Male_Torso_RomanArmor1
+    100732: Male_Torso_RomanArmor2
+    100734: Male_Torso_RomanRobe
+    100736: AMale_Body_Head6
+    100738: AMale_Body_HeadBoy1
+    100740: AFemale_Body_Girl1
+    100742: Accessory_EarringHoop
+    100744: Accessory_EarringsPearl
+    100746: Back_BackPack
+    100748: Female_Neck_AmuletJewel
+    100750: Female_Neck_AmuletMetal
+    100752: Female_Neck_AmuletString
+    100754: Head_FaceMask
+    100756: Head_PartyHat
+    100758: Head_TopHat
+    100760: Male_Neck_AmuletJewel
+    100762: Male_Neck_AmuletMetal
+    100764: Male_Neck_AmuletString
+    100766: AFemale_Body_Head6
+    100768: AFemale_Body_Head7
+    100770: AFemale_Body_Head8
+    100772: AFemale_Body_Head9
+    100774: AMale_Body_Head7
+    100776: AMale_Body_Head8
+    100778: AMale_Body_Head9
+    100780: Female_Feet_BootsPirate
+    100782: Female_Legs_Pirate1
+    100784: Female_Legs_Pirate2
+    100786: Female_Torso_Pirate1
+    100788: Female_Torso_Pirate2
+    100790: Head_Bandana
+    100792: Head_HatPirate
+    100794: Male_Feet_BootsPirate
+    100796: Male_Legs_Pirate1
+    100798: Male_Legs_Pirate2
+    100800: Male_Torso_Pirate1
+    100802: Male_Torso_Pirate2
+    100804: head_low
+    100806: AFemale_Body_Head6_bu
+    100808: AFemale_Body_Head7_bu
+    100810: AMale_Body_Head6_bu
+    100812: AMale_Body_Head7_bu
+    100814: AFemale_Body_Head9_bu
+    100816: AMale_Body_Head8.001
+    100818: AMale_Body_Head9_bu
+    100820: Hand_Main_Cutlass
+    100822: Feet_FishermanShoes
+    100824: Female_Torso_FishermanTop
+    100826: Hand_Main_FishingRod
+    100828: Hand_Main_Harpoon
+    100830: Hands_FishermanGloves
+    100832: Head_FishermanHat
+    100834: Legs_FishermanBottom
+    100836: Male_Torso_FishermanTop
+    100838: Head_ChefHat
+    400000: Arm.L
+    400002: Arm.R
+    400004: Armature
+    400006: Chest
+    400008: Female_Body_Feet
+    400010: Female_Body_Hand
+    400012: Female_Body_Head
+    400014: Female_Body_Legs
+    400016: Female_Body_Torso
+    400018: Finger1.L
+    400020: Finger1.R
+    400022: Finger2.L
+    400024: Finger2.L_end
+    400026: Finger2.R
+    400028: Finger2.R_end
+    400030: Fingers1.L
+    400032: Fingers1.R
+    400034: Fingers2.L
+    400036: Fingers2.L_end
+    400038: Fingers2.R
+    400040: Fingers2.R_end
+    400042: Foot.L
+    400044: Foot.R
+    400046: ForeArm.L
+    400048: ForeArm.R
+    400050: Hand.L
+    400052: Hand.R
+    400054: Head
+    400056: Head_end
+    400058: Hip
+    400060: //RootNode
+    400062: Leg.L
+    400064: Leg.R
+    400066: Male_Body_Feet
+    400068: Male_Body_Hand
+    400070: Male_Body_Head
+    400072: Male_Body_Legs
+    400074: Male_Body_Torso
+    400076: Neck
+    400078: Shoulder.L
+    400080: Shoulder.R
+    400082: Spine
+    400084: Thigh.L
+    400086: Thigh.R
+    400088: Thumb1.L
+    400090: Thumb1.R
+    400092: Thumb2.L
+    400094: Thumb2.R
+    400096: Thumb3.L
+    400098: Thumb3.L_end
+    400100: Thumb3.R
+    400102: Thumb3.R_end
+    400104: Toe.L
+    400106: Toe.L_end
+    400108: Toe.R
+    400110: Toe.R_end
+    400112: ReferenceMesh
+    400114: Armor1_Helmet
+    400116: Male_Feet_Armor1
+    400118: Male_Hands_Armor1
+    400120: Male_Legs_Armor1
+    400122: Male_Torso_Armor1
+    400124: Male_Torso_Armor1.001
+    400126: Male_Head_Armor1
+    400128: Mainhand_Longsword
+    400130: Hand_Main_Longsword
+    400132: Hand_Off_Armor1
+    400134: Male_Feet_Boots1
+    400136: Male_Legs_Gamberson
+    400138: Male_Torso_Gamberson
+    400140: Head_Helmet1
+    400142: Head_Helmet2
+    400144: Male_Hair_1
+    400146: Male_Hair_2
+    400148: Male_Eyebrow_1
+    400150: Male_Body_LeatherVest
+    400152: Male_Legs_LeatherPants
+    400154: Female_Hair_1
+    400156: Female_Legs_LeatherPants
+    400158: Female_Torso_LeatherVest
+    400160: Male_Torso_LeatherVest
+    400162: Female_Feet_Boots1
+    400164: Female_Torso_Armor1
+    400166: Head_Prospector
+    400168: Male_Legs_Prospector
+    400170: Male_Torso_Prospector
+    400172: Shoes
+    400174: Female_Legs_Prospector
+    400176: Female_Torso_Prospector
+    400178: Hand_Main_Pickaxe
+    400180: Hand_Main_PoleAxe
+    400182: Hand_Main_Spear
+    400184: Hand_Off_Bow
+    400186: Male_Feet_Armor2
+    400188: Male_Hands_Armor2
+    400190: Male_Head_Armor2
+    400192: Male_Legs_Armor2
+    400194: Male_Torso_Armor2
+    400196: Hood
+    400198: Male_Feet_Prospector
+    400200: Male_Legs_Robe1
+    400202: Male_Torso_Robe1
+    400204: Male_Hands_Gloves1
+    400206: Armor3
+    400208: Male_Feet_TabardBoots
+    400210: Male_Head_Hood1
+    400212: Male_Legs_Tabard1
+    400214: Male_Torso_Tabard1
+    400216: armour_body
+    400218: armour_boots
+    400220: armour_gauntlets
+    400222: armour_hoodie
+    400224: armour_mask
+    400226: armour_shoulder_pads
+    400228: black_armour
+    400230: builder_outfit1
+    400232: Male_Feet_Clothes3Boots
+    400234: Male_Legs_Clothes3
+    400236: Male_Torso_Clothes3
+    400238: Male_Feet_Lightarmor1
+    400240: Male_Hands_Lightarmor1
+    400242: Male_Head_Lightarmor1
+    400244: Male_Legs_Lightarmor1
+    400246: Male_Torso_Lightarmor1
+    400248: AFemale_Body_Feet
+    400250: AFemale_Body_Hand
+    400252: AFemale_Body_Head
+    400254: AFemale_Body_Head_old
+    400256: AFemale_Body_Legs
+    400258: AFemale_Body_Torso
+    400260: AFemale_Body_Torso_old
+    400262: AMale_Body_Feet
+    400264: AMale_Body_Hand
+    400266: AMale_Body_Head
+    400268: AMale_Body_Head_old
+    400270: AMale_Body_Legs
+    400272: AMale_Body_Neck
+    400274: AMale_Body_Torso
+    400276: AMale_Body_Torso_old
+    400278: dwarf_outfit
+    400280: fancy_outfit
+    400282: Female_Feet_Armor1
+    400284: Female_Feet_Armor2
+    400286: Female_Feet_Clothes3Boots
+    400288: Female_Feet_Lightarmor1
+    400290: Female_Feet_Prospector
+    400292: Female_Feet_TabardBoots
+    400294: Female_Legs_Armor1
+    400296: Female_Legs_Armor2
+    400298: Female_Legs_Clothes1
+    400300: Female_Legs_Clothes3
+    400302: Female_Legs_Gamberson
+    400304: Female_Legs_Lightarmor1
+    400306: Female_Legs_Robe1
+    400308: Female_Legs_Tabard1
+    400310: Female_Torso_Clothes1
+    400312: Female_Torso_Clothes3
+    400314: Female_Torso_Lightarmor1
+    400316: Hands_Armor1
+    400318: Hands_Armor2
+    400320: Hands_Gloves1
+    400322: Hands_Lightarmor1
+    400324: Head_Armor1
+    400326: Head_Armor2
+    400328: lumberjack.001
+    400330: Male_Legs_Clothes1
+    400332: Male_Torso_Clothes1
+    400334: monk_dress
+    400336: monk_hoodie
+    400338: Male_Legs_Monk
+    400340: Male_Torso_Monk
+    400342: AFemale_Body_Neck
+    400344: Female_Legs_Monk
+    400346: Female_Torso_Monk
+    400348: Female_Torso_Armor2
+    400350: Female_Torso_Gamberson
+    400352: Female_Torso_Robe1
+    400354: Female_Torso_Tabard1
+    400356: Male_Legs_Clothes2
+    400358: Male_Legs_Clothes4
+    400360: Male_Torso_Clothes2
+    400362: Male_Torso_Clothes4
+    400364: Female_Legs_Clothes4
+    400366: Female_Torso_Clothes4
+    400368: Head_Monk
+    400370: lumberjack.000
+    400372: AFemale_Body_Neck.001
+    400374: Female_Legs_Clothes5
+    400376: Female_Torso_Clothes5
+    400378: Male_Legs_Clothes5
+    400380: Male_Torso_Clothes5
+    400382: Back_CapeLace
+    400384: Back_CapeLaceHood
+    400386: Hair1
+    400388: Hair2
+    400390: Hair3
+    400392: Hair4
+    400394: Hair5
+    400396: Hair6
+    400398: Hemi
+    400400: Hemi.001
+    400402: Hand_Main_Crossbow
+    400404: Hand_Main_Dagger
+    400406: Hand_Main_halberd
+    400408: Hand_Main_Staff
+    400410: Hand_Main_Staff2
+    400412: Hand_Off_Bow2
+    400414: Hand_Off_Bow3
+    400416: Hand_Off_Shield1
+    400418: Hand_Off_Shield2
+    400420: Hand_Off_Shield3
+    400422: AFemale_Body_Head2
+    400424: AFemale_Body_Head3
+    400426: AFemale_Body_Head4
+    400428: AFemale_Body_Head5
+    400430: AMale_Body_Head2
+    400432: AMale_Body_Head3
+    400434: AMale_Body_Head4
+    400436: AMale_Body_Head5
+    400438: Hair5.001
+    400440: Hair7
+    400442: Hair8
+    400444: armour_silver
+    400446: helmet
+    400448: Male_Legs_PlateArmor1
+    400450: Male_Torso_PlateArmor1
+    400452: AMale_Body_Legs.001
+    400454: AMale_Body_Torso.001
+    400456: fur_outfit
+    400458: Male_Legs_LeatherArmor1
+    400460: Male_Torso_LeatherArmor1
+    400462: Female_Legs_ElfArmor
+    400464: Female_Legs_LeatherArmor1
+    400466: Female_Legs_PlateArmor1
+    400468: Female_Torso_ElfArmor
+    400470: Female_Torso_LeatherArmor1
+    400472: Female_Torso_PlateArmor1
+    400474: Male_Head_ElfArmor
+    400476: Male_Legs_ElfArmor
+    400478: Male_Torso_ElfArmor
+    400480: AMale_Body_Neck.001
+    400482: Female_Legs_Robe2
+    400484: Female_Torso_Robe2
+    400486: Head_Robe2
+    400488: Male_Legs_Robe2
+    400490: Male_Torso_Robe2
+    400492: Female_Legs_Robe3
+    400494: Female_Torso_Robe3
+    400496: Male_Legs_Robe3
+    400498: Male_Torso_Robe3
+    400500: Female_Legs_Robe4
+    400502: Female_Torso_Robe4
+    400504: Head_Robe4
+    400506: Male_Legs_Robe4
+    400508: Male_Torso_Robe4
+    400510: Head_Robe5
+    400512: Male_Legs_Robe5
+    400514: Male_Torso_Robe5
+    400516: Female_Legs_Robe5
+    400518: Female_Torso_Robe5
+    400520: Back_ElfQuiver
+    400522: Head_ElfArmor
+    400524: Hair10
+    400526: Hair11
+    400528: Hair12
+    400530: Hair13
+    400532: Hair9
+    400534: Female_dress_black_red
+    400536: Female_dress_blue
+    400538: Female_dress_red
+    400540: Female_dress_red_black
+    400542: Female_dress_white
+    400544: Female_dress_white_black
+    400546: Female_dress_white_brown
+    400548: Female_dress_white_red
+    400550: Female_Feet_LacedShoes
+    400552: Beard1
+    400554: Beard2
+    400556: Beard3
+    400558: Beard4
+    400560: Beard5
+    400562: Beard6
+    400564: Beard7
+    400566: Beard8
+    400568: Eyebrow_1
+    400570: Eyebrow_2
+    400572: Eyebrow_3
+    400574: Eyebrow_4
+    400576: Eyebrow_5
+    400578: Eyebrow_6
+    400580: Eyebrow_7
+    400582: Eyebrow_8
+    400584: Female_Legs_Clothes2
+    400586: Female_Torso_Clothes2
+    400588: Back_Quiver
+    400590: Hands_LeatherRobe
+    400592: Male_Feet_LeatherRobe
+    400594: Male_Head_LeatherRobe
+    400596: Male_Legs_LeatherRobe
+    400598: Male_Torso_LeatherRobe
+    400600: Female_Feet_LeatherRobe
+    400602: Female_Head_LeatherRobe
+    400604: Female_Legs_LeatherRobe
+    400606: Female_Torso_LeatherRobe
+    400608: Head_LeatherRobe
+    400610: Female_Hands_LeatherRobe
+    400612: Male_Hands_LeatherRobe
+    400614: Hand_Main_axe
+    400616: Hand_Main_broom
+    400618: Hand_Main_hammer
+    400620: Hand_Main_pitchfork
+    400622: Hand_Main_scythe
+    400624: Hand_Main_sickle
+    400626: Hand_Main_wooden_staff
+    400628: Beard10
+    400630: Beard9
+    400632: Cape1
+    400634: Cape2
+    400636: Cape3
+    400638: Back_Cape1
+    400640: Back_Cape2
+    400642: Back_Cape3
+    400644: Hair14
+    400646: Hair15
+    400648: Hair16
+    400650: Neck_AmuletTest
+    400652: Female_Legs_Samurai1
+    400654: Female_Legs_Samurai2
+    400656: Female_Torso_Samurai1
+    400658: Female_Torso_Samurai2
+    400660: Hand_Main_Katana
+    400662: Head_Samurai1
+    400664: Head_Samurai2
+    400666: Head_SamuraiMask
+    400668: Male_Legs_Samurai1
+    400670: Male_Legs_Samurai2
+    400672: Male_Torso_Samurai1
+    400674: Male_Torso_Samurai2
+    400676: Female_Feet_SamuraiSandal
+    400678: Male_Feet_SamuraiSandal
+    400680: Male_Feet_Sandal
+    400682: Female_Legs_Tunic
+    400684: Female_Legs_WorkerClothes
+    400686: Female_Torso_Tunic
+    400688: Female_Torso_WorkerClothes
+    400690: Male_Legs_Tunic
+    400692: Male_Legs_WorkerClothes
+    400694: Male_Torso_Tunic
+    400696: Male_Torso_WorkerClothes
+    400698: Female_Feet_Sandal
+    400700: Female_Legs_RomanArmor1
+    400702: Female_Legs_RomanArmor2
+    400704: Female_Legs_RomanRobe
+    400706: Female_Torso_RomanArmor1
+    400708: Female_Torso_RomanArmor2
+    400710: Female_Torso_RomanRobe
+    400712: Hand_Off_RomanShield
+    400714: Head_GladiatorHelmet
+    400716: Head_LeafCrown
+    400718: Head_RomanHelmet
+    400720: Head_RomanHelmet2
+    400722: Head_RomanHelmet3
+    400724: Male_Legs_RomanArmor1
+    400726: Male_Legs_RomanArmor2
+    400728: Male_Legs_RomanRobe
+    400730: Male_Torso_RomanArmor1
+    400732: Male_Torso_RomanArmor2
+    400734: Male_Torso_RomanRobe
+    400736: AMale_Body_Head6
+    400738: AMale_Body_HeadBoy1
+    400740: AFemale_Body_Girl1
+    400742: Accessory_EarringHoop
+    400744: Accessory_EarringsPearl
+    400746: Back_BackPack
+    400748: Female_Neck_AmuletJewel
+    400750: Female_Neck_AmuletMetal
+    400752: Female_Neck_AmuletString
+    400754: Head_FaceMask
+    400756: Head_PartyHat
+    400758: Head_TopHat
+    400760: Male_Neck_AmuletJewel
+    400762: Male_Neck_AmuletMetal
+    400764: Male_Neck_AmuletString
+    400766: AFemale_Body_Head6
+    400768: AFemale_Body_Head7
+    400770: AFemale_Body_Head8
+    400772: AFemale_Body_Head9
+    400774: AMale_Body_Head7
+    400776: AMale_Body_Head8
+    400778: AMale_Body_Head9
+    400780: Female_Feet_BootsPirate
+    400782: Female_Legs_Pirate1
+    400784: Female_Legs_Pirate2
+    400786: Female_Torso_Pirate1
+    400788: Female_Torso_Pirate2
+    400790: Head_Bandana
+    400792: Head_HatPirate
+    400794: Male_Feet_BootsPirate
+    400796: Male_Legs_Pirate1
+    400798: Male_Legs_Pirate2
+    400800: Male_Torso_Pirate1
+    400802: Male_Torso_Pirate2
+    400804: head_low
+    400806: AFemale_Body_Head6_bu
+    400808: AFemale_Body_Head7_bu
+    400810: AMale_Body_Head6_bu
+    400812: AMale_Body_Head7_bu
+    400814: AFemale_Body_Head9_bu
+    400816: AMale_Body_Head8.001
+    400818: AMale_Body_Head9_bu
+    400820: Hand_Main_Cutlass
+    400822: Feet_FishermanShoes
+    400824: Female_Torso_FishermanTop
+    400826: Hand_Main_FishingRod
+    400828: Hand_Main_Harpoon
+    400830: Hands_FishermanGloves
+    400832: Head_FishermanHat
+    400834: Legs_FishermanBottom
+    400836: Male_Torso_FishermanTop
+    400838: Head_ChefHat
+    2100000: Skin_Female
+    2100002: Skin_Male
+    2100004: Amor2  Helmet 1
+    2100006: THSword
+    2100008: Shield
+    2100010: Gamberson Helmet 3
+    2100012: Gamberson Helmet 3.001
+    2100014: Archer Helmet 4
+    2100016: Material_002__Hair_5_BAND_d_tga
+    2100018: hair_d1__HAIR_D1_2_tga
+    2100020: hair_d1.009
+    2100022: Eyebrow
+    2100024: Skin_NoColor
+    2100026: Mouth
+    2100028: Eye
+    2100030: Leather Vest.001
+    2100032: Leather Pants
+    2100034: Vest Boxes.001
+    2100036: Leather Vest
+    2100038: Skin_NoColorFemale
+    2100040: Eye_Female
+    2100042: Outfit
+    2100044: Helmet
+    2100046: Prospector Shoes
+    2100048: Pickaxe
+    2100050: Spear
+    2100052: Bow
+    2100054: Armor1 Helmet2
+    2100056: Armor1 Helmet2.001
+    2100058: Skirt
+    2100060: Hood
+    2100062: Robe
+    2100064: Gloves
+    2100066: Archer Helmet 4.001
+    2100068: black_armour1
+    2100070: builder_outfit
+    2100072: dwarf2
+    2100074: monk2
+    2100076: lumberjack2
+    2100078: fancy2
+    2100080: ww2
+    2100082: LongswordHandle
+    2100084: Gold
+    2100086: Green
+    2100088: green
+    2100090: Material.001
+    2100092: HairCards.004
+    2100094: HairCards.003
+    2100096: HairCards.002
+    2100098: HairCards
+    2100100: HairCards.008
+    2100102: staff_texture_02_wood
+    2100104: staff_texture_02
+    2100106: staff_texture_01_wood
+    2100108: staff_texture_01
+    2100110: shield_texture_03
+    2100112: shield_texture_03_wood
+    2100114: shield_texture_02
+    2100116: shield_texture_01
+    2100118: shield_texture_01_leather
+    2100120: halberd_texture
+    2100122: halberd_texture_wood
+    2100124: dagger_texture
+    2100126: dagger_texture_wood
+    2100128: bow_texture_02
+    2100130: bow_texture_01
+    2100132: crossbow_texture
+    2100134: crossbow_texture_wood
+    2100136: Female
+    2100138: Skin_MaleNoColor
+    2100140: EuropeanWoman
+    2100142: Asian Female
+    2100144: AfricanFemale
+    2100146: Man
+    2100148: EuropeanMan
+    2100150: AsianMale
+    2100152: armour_silver_texture
+    2100154: Fabri
+    2100156: fur_texture
+    2100158: fur_outfit_texture
+    2100160: armour_gold_texture
+    2100162: dress_black_texture
+    2100164: dress_green_texture
+    2100166: dress_grey_texture
+    2100168: wizzard_texture
+    2100170: quiver_texture
+    2100172: FemaleCards.005
+    2100174: Hairband
+    2100176: FemaleCards.003
+    2100178: FemaleCards.002
+    2100180: FemaleCards.001
+    2100182: FemaleCards
+    2100184: dress_white_red_texture
+    2100186: dress_white_brown_texture
+    2100188: dress_white_black_texture
+    2100190: dress_red_texture
+    2100192: dress_black_red_texture
+    2100194: dress_blue_texture
+    2100196: dress_red_black_texture
+    2100198: shoes_texture
+    2100200: dress_white_texture
+    2100202: BeardCards.001
+    2100204: BeardCards
+    2100206: BeardCards.002
+    2100208: BeardCards.007
+    2100210: BeardCards.006
+    2100212: BeardCards.005
+    2100214: BeardCards.004
+    2100216: BeardCards.003
+    2100218: quiver_old_texture
+    2100220: arrows_texture
+    2100222: boots_black_texture
+    2100224: black_robe_texture
+    2100226: black_robe_chain
+    2100228: staff_texture
+    2100230: axe_texture
+    2100232: axe_m_texture
+    2100234: pitchfork_m_texture
+    2100236: pitchfork_texture
+    2100238: sickle_m_texture
+    2100240: sickle_texture
+    2100242: hammer_texture
+    2100244: hammer_m_texture
+    2100246: broom_texture
+    2100248: broom_h_texture
+    2100250: scythe_textures
+    2100252: scythe_m_textures
+    2100254: Capes.003
+    2100256: Capes.002
+    2100258: Capes.001
+    2100260: Capes
+    2100262: BeardCards.009
+    2100264: BeardCards.008
+    2100266: FemaleCards.007
+    2100268: FemaleCards.006
+    2100270: FemaleCards.004
+    2100272: No Name
+    2300000: //RootNode
+    2300002: Armor1_Helmet
+    2300004: Shoes
+    2300006: ReferenceMesh
+    2300008: armour_body
+    2300010: armour_boots
+    2300012: armour_gauntlets
+    2300014: armour_hoodie
+    2300016: armour_mask
+    2300018: armour_shoulder_pads
+    2300020: dwarf_outfit
+    2300022: fancy_outfit
+    2300024: lumberjack.001
+    2300026: monk_dress
+    2300028: monk_hoodie
+    2300030: lumberjack.000
+    2300032: helmet
+    2300034: Beard10
+    2300036: Cape1
+    2300038: Cape2
+    2300040: Cape3
+    2300042: Hood
+    2300044: Male_Feet_Sandal
+    2300046: head_low
+    3300000: //RootNode
+    3300002: Armor1_Helmet
+    3300004: Shoes
+    3300006: ReferenceMesh
+    3300008: armour_body
+    3300010: armour_boots
+    3300012: armour_gauntlets
+    3300014: armour_hoodie
+    3300016: armour_mask
+    3300018: armour_shoulder_pads
+    3300020: dwarf_outfit
+    3300022: fancy_outfit
+    3300024: lumberjack.001
+    3300026: monk_dress
+    3300028: monk_hoodie
+    3300030: lumberjack.000
+    3300032: helmet
+    3300034: Beard10
+    3300036: Cape1
+    3300038: Cape2
+    3300040: Cape3
+    3300042: Hood
+    3300044: Male_Feet_Sandal
+    3300046: head_low
+    4300000: Female_Body_Feet
+    4300002: Female_Body_Head
+    4300004: Female_Body_Legs
+    4300006: Female_Body_Hand
+    4300008: Female_Body_Torso
+    4300010: Male_Body_Feet
+    4300012: Male_Body_Legs
+    4300014: Male_Body_Hand
+    4300016: Male_Body_Head
+    4300018: Male_Body_Torso
+    4300020: ReferenceMesh
+    4300022: Male_Feet_Armor1
+    4300024: Male_Legs_Armor1
+    4300026: Male_Torso_Armor1
+    4300028: Male_Hands_Armor1
+    4300030: Armor1_Helmet
+    4300032: Male_Torso_Armor1.001
+    4300034: Male_Head_Armor1
+    4300036: Mainhand_Longsword
+    4300038: Hand_Main_Longsword
+    4300040: Hand_Off_Armor1
+    4300042: Male_Feet_Boots1
+    4300044: Male_Torso_Gamberson
+    4300046: Male_Legs_Gamberson
+    4300048: Head_Helmet1
+    4300050: Head_Helmet2
+    4300052: Male_Hair_1
+    4300054: Male_Hair_2
+    4300056: Male_Eyebrow_1
+    4300058: Male_Body_LeatherVest
+    4300060: Male_Legs_LeatherPants
+    4300062: Female_Hair_1
+    4300064: Female_Legs_LeatherPants
+    4300066: Female_Torso_LeatherVest
+    4300068: Male_Torso_LeatherVest
+    4300070: Female_Feet_Boots1
+    4300072: Female_Torso_Armor1
+    4300074: Male_Legs_Prospector
+    4300076: Male_Torso_Prospector
+    4300078: Head_Prospector
+    4300080: Shoes
+    4300082: Female_Legs_Prospector
+    4300084: Female_Torso_Prospector
+    4300086: Hand_Main_Pickaxe
+    4300088: Hand_Main_Spear
+    4300090: Hand_Main_PoleAxe
+    4300092: Hand_Off_Bow
+    4300094: Male_Feet_Armor2
+    4300096: Male_Torso_Armor2
+    4300098: Male_Legs_Armor2
+    4300100: Male_Hands_Armor2
+    4300102: Male_Head_Armor2
+    4300104: Male_Legs_Robe1
+    4300106: Hood
+    4300108: Male_Torso_Robe1
+    4300110: Male_Feet_Prospector
+    4300112: Male_Hands_Gloves1
+    4300114: Armor3
+    4300116: Male_Head_Hood1
+    4300118: Male_Legs_Tabard1
+    4300120: Male_Torso_Tabard1
+    4300122: Male_Feet_TabardBoots
+    4300124: armour_mask
+    4300126: armour_shoulder_pads
+    4300128: armour_gauntlets
+    4300130: armour_body
+    4300132: armour_hoodie
+    4300134: armour_boots
+    4300136: Male_Feet_Clothes3Boots
+    4300138: Male_Legs_Clothes3
+    4300140: Male_Torso_Clothes3
+    4300142: Male_Head_Lightarmor1
+    4300144: Male_Hands_Lightarmor1
+    4300146: Male_Feet_Lightarmor1
+    4300148: Male_Legs_Lightarmor1
+    4300150: Male_Torso_Lightarmor1
+    4300152: dwarf_outfit
+    4300154: monk_dress
+    4300156: monk_hoodie
+    4300158: lumberjack.001
+    4300160: fancy_outfit
+    4300162: Female_Legs_Clothes1
+    4300164: Female_Torso_Clothes1
+    4300166: Male_Legs_Clothes1
+    4300168: Male_Torso_Clothes1
+    4300170: Female_Feet_Clothes3Boots
+    4300172: Female_Feet_Lightarmor1
+    4300174: Female_Feet_Prospector
+    4300176: Female_Feet_TabardBoots
+    4300178: Female_Feet_Armor2
+    4300180: Female_Feet_Armor1
+    4300182: Female_Legs_Clothes3
+    4300184: Female_Legs_Gamberson
+    4300186: Female_Legs_Robe1
+    4300188: Female_Legs_Tabard1
+    4300190: Female_Legs_Armor2
+    4300192: Female_Legs_Armor1
+    4300194: AFemale_Body_Head_old
+    4300196: Head_Armor2
+    4300198: AMale_Body_Neck
+    4300200: AMale_Body_Head_old
+    4300202: AMale_Body_Torso
+    4300204: AFemale_Body_Torso
+    4300206: Female_Torso_Clothes3
+    4300208: Female_Legs_Lightarmor1
+    4300210: Female_Torso_Lightarmor1
+    4300212: Hands_Lightarmor1
+    4300214: Hands_Gloves1
+    4300216: AFemale_Body_Feet
+    4300218: AFemale_Body_Head
+    4300220: AFemale_Body_Legs
+    4300222: AFemale_Body_Hand
+    4300224: AFemale_Body_Torso_old
+    4300226: AMale_Body_Feet
+    4300228: AMale_Body_Legs
+    4300230: AMale_Body_Hand
+    4300232: AMale_Body_Head
+    4300234: AMale_Body_Torso_old
+    4300236: Hands_Armor1
+    4300238: Head_Armor1
+    4300240: Hands_Armor2
+    4300242: Male_Torso_Monk
+    4300244: Male_Legs_Monk
+    4300246: Female_Legs_Monk
+    4300248: AFemale_Body_Neck
+    4300250: Female_Torso_Monk
+    4300252: Female_Torso_Robe1
+    4300254: Female_Torso_Gamberson
+    4300256: Female_Torso_Armor2
+    4300258: Female_Torso_Tabard1
+    4300260: Male_Legs_Clothes4
+    4300262: Male_Torso_Clothes4
+    4300264: Male_Legs_Clothes2
+    4300266: Male_Torso_Clothes2
+    4300268: Female_Legs_Clothes4
+    4300270: Female_Torso_Clothes4
+    4300272: Head_Monk
+    4300274: lumberjack.000
+    4300276: Female_Legs_Clothes5
+    4300278: AFemale_Body_Neck.001
+    4300280: Female_Torso_Clothes5
+    4300282: Male_Legs_Clothes5
+    4300284: Male_Torso_Clothes5
+    4300286: Back_CapeLace
+    4300288: Back_CapeLaceHood
+    4300290: Hair5
+    4300292: Hair4
+    4300294: Hair3
+    4300296: Hair2
+    4300298: Hair1
+    4300300: Hair6
+    4300302: Hand_Main_Staff2
+    4300304: Hand_Main_Staff
+    4300306: Hand_Off_Shield2
+    4300308: Hand_Off_Shield3
+    4300310: Hand_Off_Shield1
+    4300312: Hand_Main_halberd
+    4300314: Hand_Main_Dagger
+    4300316: Hand_Off_Bow3
+    4300318: Hand_Off_Bow2
+    4300320: Hand_Main_Crossbow
+    4300322: Hair5.001
+    4300324: Hair7
+    4300326: AFemale_Body_Head5
+    4300328: AFemale_Body_Head4
+    4300330: AFemale_Body_Head3
+    4300332: AFemale_Body_Head2
+    4300334: AMale_Body_Head5
+    4300336: AMale_Body_Head4
+    4300338: AMale_Body_Head3
+    4300340: AMale_Body_Head2
+    4300342: Hair8
+    4300344: helmet
+    4300346: Male_Legs_PlateArmor1
+    4300348: Male_Torso_PlateArmor1
+    4300350: Male_Legs_LeatherArmor1
+    4300352: AMale_Body_Legs.001
+    4300354: Male_Torso_LeatherArmor1
+    4300356: AMale_Body_Torso.001
+    4300358: Female_Legs_LeatherArmor1
+    4300360: Female_Torso_LeatherArmor1
+    4300362: Female_Legs_ElfArmor
+    4300364: Female_Torso_ElfArmor
+    4300366: Male_Torso_ElfArmor
+    4300368: Male_Legs_ElfArmor
+    4300370: Male_Head_ElfArmor
+    4300372: Female_Legs_PlateArmor1
+    4300374: Female_Torso_PlateArmor1
+    4300376: Head_Robe2
+    4300378: Male_Legs_Robe2
+    4300380: Male_Torso_Robe2
+    4300382: Female_Torso_Robe2
+    4300384: Female_Legs_Robe2
+    4300386: AMale_Body_Neck.001
+    4300388: Female_Legs_Robe3
+    4300390: Male_Legs_Robe3
+    4300392: Female_Torso_Robe3
+    4300394: Male_Torso_Robe3
+    4300396: Head_Robe4
+    4300398: Female_Legs_Robe4
+    4300400: Female_Torso_Robe4
+    4300402: Male_Legs_Robe4
+    4300404: Male_Torso_Robe4
+    4300406: Head_Robe5
+    4300408: Male_Legs_Robe5
+    4300410: Male_Torso_Robe5
+    4300412: Female_Legs_Robe5
+    4300414: Female_Torso_Robe5
+    4300416: Back_ElfQuiver
+    4300418: Head_ElfArmor
+    4300420: Hair13
+    4300422: Hair12
+    4300424: Hair11
+    4300426: Hair10
+    4300428: Hair9
+    4300430: Female_dress_white_red
+    4300432: Female_dress_white_brown
+    4300434: Female_dress_white_black
+    4300436: Female_dress_red
+    4300438: Female_dress_black_red
+    4300440: Female_dress_blue
+    4300442: Female_dress_red_black
+    4300444: Female_Feet_LacedShoes
+    4300446: Female_dress_white
+    4300448: Beard2
+    4300450: Beard1
+    4300452: Beard3
+    4300454: Beard8
+    4300456: Beard7
+    4300458: Beard6
+    4300460: Beard5
+    4300462: Beard4
+    4300464: Eyebrow_6
+    4300466: Eyebrow_5
+    4300468: Eyebrow_4
+    4300470: Eyebrow_3
+    4300472: Eyebrow_2
+    4300474: Eyebrow_1
+    4300476: Eyebrow_7
+    4300478: Eyebrow_8
+    4300480: Female_Legs_Clothes2
+    4300482: Female_Torso_Clothes2
+    4300484: Back_Quiver
+    4300486: Male_Feet_LeatherRobe
+    4300488: Male_Legs_LeatherRobe
+    4300490: Male_Head_LeatherRobe
+    4300492: Hands_LeatherRobe
+    4300494: Male_Torso_LeatherRobe
+    4300496: Female_Head_LeatherRobe
+    4300498: Female_Feet_LeatherRobe
+    4300500: Female_Legs_LeatherRobe
+    4300502: Female_Torso_LeatherRobe
+    4300504: Head_LeatherRobe
+    4300506: Female_Hands_LeatherRobe
+    4300508: Male_Hands_LeatherRobe
+    4300510: Hand_Main_wooden_staff
+    4300512: Hand_Main_axe
+    4300514: Hand_Main_pitchfork
+    4300516: Hand_Main_sickle
+    4300518: Hand_Main_hammer
+    4300520: Hand_Main_broom
+    4300522: Hand_Main_scythe
+    4300524: Cape3
+    4300526: Cape2
+    4300528: Cape1
+    4300530: Beard10
+    4300532: Beard9
+    4300534: Back_Cape3
+    4300536: Back_Cape2
+    4300538: Back_Cape1
+    4300540: Hair16
+    4300542: Hair15
+    4300544: Hair14
+    4300546: Neck_AmuletTest
+    4300548: Female_Torso_Samurai1
+    4300550: Female_Torso_Samurai2
+    4300552: Female_Legs_Samurai1
+    4300554: Female_Legs_Samurai2
+    4300556: Hand_Main_Katana
+    4300558: Male_Legs_Samurai2
+    4300560: Male_Torso_Samurai2
+    4300562: Male_Legs_Samurai1
+    4300564: Male_Torso_Samurai1
+    4300566: Head_Samurai2
+    4300568: Head_SamuraiMask
+    4300570: Head_Samurai1
+    4300572: Male_Feet_Sandal
+    4300574: Male_Feet_SamuraiSandal
+    4300576: Female_Feet_SamuraiSandal
+    4300578: Female_Legs_Tunic
+    4300580: Female_Torso_Tunic
+    4300582: Male_Legs_Tunic
+    4300584: Male_Torso_Tunic
+    4300586: Female_Torso_WorkerClothes
+    4300588: Female_Legs_WorkerClothes
+    4300590: Male_Legs_WorkerClothes
+    4300592: Male_Torso_WorkerClothes
+    4300594: Hand_Off_RomanShield
+    4300596: Head_GladiatorHelmet
+    4300598: Head_RomanHelmet3
+    4300600: Female_Legs_RomanArmor2
+    4300602: Female_Torso_RomanArmor2
+    4300604: Male_Legs_RomanArmor2
+    4300606: Male_Torso_RomanArmor2
+    4300608: Female_Legs_RomanArmor1
+    4300610: Female_Torso_RomanArmor1
+    4300612: Male_Legs_RomanArmor1
+    4300614: Male_Torso_RomanArmor1
+    4300616: Head_RomanHelmet
+    4300618: Head_RomanHelmet2
+    4300620: Head_LeafCrown
+    4300622: Female_Torso_RomanRobe
+    4300624: Female_Legs_RomanRobe
+    4300626: Female_Feet_Sandal
+    4300628: Male_Legs_RomanRobe
+    4300630: Male_Torso_RomanRobe
+    4300632: AMale_Body_Head6
+    4300634: AMale_Body_HeadBoy1
+    4300636: AFemale_Body_Girl1
+    4300638: Head_TopHat
+    4300640: Accessory_EarringHoop
+    4300642: Accessory_EarringsPearl
+    4300644: Male_Neck_AmuletString
+    4300646: Male_Neck_AmuletMetal
+    4300648: Female_Neck_AmuletMetal
+    4300650: Female_Neck_AmuletString
+    4300652: Head_FaceMask
+    4300654: Head_PartyHat
+    4300656: Back_BackPack
+    4300658: Female_Neck_AmuletJewel
+    4300660: Male_Neck_AmuletJewel
+    4300662: AMale_Body_Head9
+    4300664: AFemale_Body_Head9
+    4300666: AMale_Body_Head8
+    4300668: AFemale_Body_Head8
+    4300670: AMale_Body_Head7
+    4300672: AFemale_Body_Head7
+    4300674: AFemale_Body_Head6
+    4300676: Female_Torso_Pirate2
+    4300678: Male_Torso_Pirate2
+    4300680: Female_Legs_Pirate2
+    4300682: Male_Legs_Pirate2
+    4300684: Female_Torso_Pirate1
+    4300686: Female_Legs_Pirate1
+    4300688: Female_Feet_BootsPirate
+    4300690: Male_Feet_BootsPirate
+    4300692: Head_HatPirate
+    4300694: Head_Bandana
+    4300696: Male_Legs_Pirate1
+    4300698: Male_Torso_Pirate1
+    4300700: head_low
+    4300702: AFemale_Body_Head6_bu
+    4300704: AFemale_Body_Head7_bu
+    4300706: AMale_Body_Head6_bu
+    4300708: AMale_Body_Head7_bu
+    4300710: AMale_Body_Head8.001
+    4300712: AMale_Body_Head9_bu
+    4300714: AFemale_Body_Head9_bu
+    4300716: Hand_Main_Cutlass
+    4300718: Female_Torso_FishermanTop
+    4300720: Hand_Main_FishingRod
+    4300722: Hand_Main_Harpoon
+    4300724: Male_Torso_FishermanTop
+    4300726: Hands_FishermanGloves
+    4300728: Head_FishermanHat
+    4300730: Legs_FishermanBottom
+    4300732: Feet_FishermanShoes
+    4300734: Head_ChefHat
+    9500000: //RootNode
+    10800000: Hemi
+    10800002: Hemi.001
+    13700000: Female_Body_Feet
+    13700002: Female_Body_Hand
+    13700004: Female_Body_Head
+    13700006: Female_Body_Legs
+    13700008: Female_Body_Torso
+    13700010: Male_Body_Feet
+    13700012: Male_Body_Hand
+    13700014: Male_Body_Head
+    13700016: Male_Body_Legs
+    13700018: Male_Body_Torso
+    13700020: ReferenceMesh
+    13700022: Male_Feet_Armor1
+    13700024: Male_Hands_Armor1
+    13700026: Male_Legs_Armor1
+    13700028: Male_Torso_Armor1
+    13700030: Male_Torso_Armor1.001
+    13700032: Male_Head_Armor1
+    13700034: Mainhand_Longsword
+    13700036: Hand_Main_Longsword
+    13700038: Hand_Off_Armor1
+    13700040: Male_Feet_Boots1
+    13700042: Male_Legs_Gamberson
+    13700044: Male_Torso_Gamberson
+    13700046: Head_Helmet1
+    13700048: Head_Helmet2
+    13700050: Male_Hair_1
+    13700052: Male_Hair_2
+    13700054: Male_Eyebrow_1
+    13700056: Male_Body_LeatherVest
+    13700058: Male_Legs_LeatherPants
+    13700060: Female_Hair_1
+    13700062: Female_Legs_LeatherPants
+    13700064: Female_Torso_LeatherVest
+    13700066: Male_Torso_LeatherVest
+    13700068: Female_Feet_Boots1
+    13700070: Female_Torso_Armor1
+    13700072: Head_Prospector
+    13700074: Male_Legs_Prospector
+    13700076: Male_Torso_Prospector
+    13700078: Female_Legs_Prospector
+    13700080: Female_Torso_Prospector
+    13700082: Hand_Main_Pickaxe
+    13700084: Hand_Main_PoleAxe
+    13700086: Hand_Main_Spear
+    13700088: Hand_Off_Bow
+    13700090: Male_Feet_Armor2
+    13700092: Male_Hands_Armor2
+    13700094: Male_Head_Armor2
+    13700096: Male_Legs_Armor2
+    13700098: Male_Torso_Armor2
+    13700100: Hood
+    13700102: Male_Feet_Prospector
+    13700104: Male_Legs_Robe1
+    13700106: Male_Torso_Robe1
+    13700108: Male_Hands_Gloves1
+    13700110: Armor3
+    13700112: Male_Feet_TabardBoots
+    13700114: Male_Head_Hood1
+    13700116: Male_Legs_Tabard1
+    13700118: Male_Torso_Tabard1
+    13700120: Male_Feet_Clothes3Boots
+    13700122: Male_Legs_Clothes3
+    13700124: Male_Torso_Clothes3
+    13700126: Male_Feet_Lightarmor1
+    13700128: Male_Hands_Lightarmor1
+    13700130: Male_Head_Lightarmor1
+    13700132: Male_Legs_Lightarmor1
+    13700134: Male_Torso_Lightarmor1
+    13700136: AFemale_Body_Feet
+    13700138: AFemale_Body_Hand
+    13700140: AFemale_Body_Head
+    13700142: AFemale_Body_Head_old
+    13700144: AFemale_Body_Legs
+    13700146: AFemale_Body_Torso
+    13700148: AFemale_Body_Torso_old
+    13700150: AMale_Body_Feet
+    13700152: AMale_Body_Hand
+    13700154: AMale_Body_Head
+    13700156: AMale_Body_Head_old
+    13700158: AMale_Body_Legs
+    13700160: AMale_Body_Neck
+    13700162: AMale_Body_Torso
+    13700164: AMale_Body_Torso_old
+    13700166: Female_Feet_Armor1
+    13700168: Female_Feet_Armor2
+    13700170: Female_Feet_Clothes3Boots
+    13700172: Female_Feet_Lightarmor1
+    13700174: Female_Feet_Prospector
+    13700176: Female_Feet_TabardBoots
+    13700178: Female_Legs_Armor1
+    13700180: Female_Legs_Armor2
+    13700182: Female_Legs_Clothes1
+    13700184: Female_Legs_Clothes3
+    13700186: Female_Legs_Gamberson
+    13700188: Female_Legs_Lightarmor1
+    13700190: Female_Legs_Robe1
+    13700192: Female_Legs_Tabard1
+    13700194: Female_Torso_Clothes1
+    13700196: Female_Torso_Clothes3
+    13700198: Female_Torso_Lightarmor1
+    13700200: Hands_Armor1
+    13700202: Hands_Armor2
+    13700204: Hands_Gloves1
+    13700206: Hands_Lightarmor1
+    13700208: Head_Armor1
+    13700210: Head_Armor2
+    13700212: Male_Legs_Clothes1
+    13700214: Male_Torso_Clothes1
+    13700216: Male_Legs_Monk
+    13700218: Male_Torso_Monk
+    13700220: AFemale_Body_Neck
+    13700222: Female_Legs_Monk
+    13700224: Female_Torso_Monk
+    13700226: Female_Torso_Armor2
+    13700228: Female_Torso_Gamberson
+    13700230: Female_Torso_Robe1
+    13700232: Female_Torso_Tabard1
+    13700234: Male_Legs_Clothes2
+    13700236: Male_Legs_Clothes4
+    13700238: Male_Torso_Clothes2
+    13700240: Male_Torso_Clothes4
+    13700242: Female_Legs_Clothes4
+    13700244: Female_Torso_Clothes4
+    13700246: Head_Monk
+    13700248: AFemale_Body_Neck.001
+    13700250: Female_Legs_Clothes5
+    13700252: Female_Torso_Clothes5
+    13700254: Male_Legs_Clothes5
+    13700256: Male_Torso_Clothes5
+    13700258: Back_CapeLace
+    13700260: Back_CapeLaceHood
+    13700262: Hair1
+    13700264: Hair2
+    13700266: Hair3
+    13700268: Hair4
+    13700270: Hair5
+    13700272: Hair6
+    13700274: Hand_Main_Crossbow
+    13700276: Hand_Main_Dagger
+    13700278: Hand_Main_halberd
+    13700280: Hand_Main_Staff
+    13700282: Hand_Main_Staff2
+    13700284: Hand_Off_Bow2
+    13700286: Hand_Off_Bow3
+    13700288: Hand_Off_Shield1
+    13700290: Hand_Off_Shield2
+    13700292: Hand_Off_Shield3
+    13700294: AFemale_Body_Head2
+    13700296: AFemale_Body_Head3
+    13700298: AFemale_Body_Head4
+    13700300: AFemale_Body_Head5
+    13700302: AMale_Body_Head2
+    13700304: AMale_Body_Head3
+    13700306: AMale_Body_Head4
+    13700308: AMale_Body_Head5
+    13700310: Hair5.001
+    13700312: Hair7
+    13700314: Hair8
+    13700316: Male_Legs_PlateArmor1
+    13700318: Male_Torso_PlateArmor1
+    13700320: AMale_Body_Legs.001
+    13700322: AMale_Body_Torso.001
+    13700324: Male_Legs_LeatherArmor1
+    13700326: Male_Torso_LeatherArmor1
+    13700328: Female_Legs_ElfArmor
+    13700330: Female_Legs_LeatherArmor1
+    13700332: Female_Legs_PlateArmor1
+    13700334: Female_Torso_ElfArmor
+    13700336: Female_Torso_LeatherArmor1
+    13700338: Female_Torso_PlateArmor1
+    13700340: Male_Head_ElfArmor
+    13700342: Male_Legs_ElfArmor
+    13700344: Male_Torso_ElfArmor
+    13700346: AMale_Body_Neck.001
+    13700348: Female_Legs_Robe2
+    13700350: Female_Torso_Robe2
+    13700352: Head_Robe2
+    13700354: Male_Legs_Robe2
+    13700356: Male_Torso_Robe2
+    13700358: Female_Legs_Robe3
+    13700360: Female_Torso_Robe3
+    13700362: Male_Legs_Robe3
+    13700364: Male_Torso_Robe3
+    13700366: Female_Legs_Robe4
+    13700368: Female_Torso_Robe4
+    13700370: Head_Robe4
+    13700372: Male_Legs_Robe4
+    13700374: Male_Torso_Robe4
+    13700376: Head_Robe5
+    13700378: Male_Legs_Robe5
+    13700380: Male_Torso_Robe5
+    13700382: Female_Legs_Robe5
+    13700384: Female_Torso_Robe5
+    13700386: Back_ElfQuiver
+    13700388: Head_ElfArmor
+    13700390: Hair10
+    13700392: Hair11
+    13700394: Hair12
+    13700396: Hair13
+    13700398: Hair9
+    13700400: Female_dress_black_red
+    13700402: Female_dress_blue
+    13700404: Female_dress_red
+    13700406: Female_dress_red_black
+    13700408: Female_dress_white
+    13700410: Female_dress_white_black
+    13700412: Female_dress_white_brown
+    13700414: Female_dress_white_red
+    13700416: Female_Feet_LacedShoes
+    13700418: Beard1
+    13700420: Beard2
+    13700422: Beard3
+    13700424: Beard4
+    13700426: Beard5
+    13700428: Beard6
+    13700430: Beard7
+    13700432: Beard8
+    13700434: Eyebrow_1
+    13700436: Eyebrow_2
+    13700438: Eyebrow_3
+    13700440: Eyebrow_4
+    13700442: Eyebrow_5
+    13700444: Eyebrow_6
+    13700446: Eyebrow_7
+    13700448: Eyebrow_8
+    13700450: Female_Legs_Clothes2
+    13700452: Female_Torso_Clothes2
+    13700454: Back_Quiver
+    13700456: Hands_LeatherRobe
+    13700458: Male_Feet_LeatherRobe
+    13700460: Male_Head_LeatherRobe
+    13700462: Male_Legs_LeatherRobe
+    13700464: Male_Torso_LeatherRobe
+    13700466: Female_Feet_LeatherRobe
+    13700468: Female_Head_LeatherRobe
+    13700470: Female_Legs_LeatherRobe
+    13700472: Female_Torso_LeatherRobe
+    13700474: Head_LeatherRobe
+    13700476: Female_Hands_LeatherRobe
+    13700478: Male_Hands_LeatherRobe
+    13700480: Hand_Main_axe
+    13700482: Hand_Main_broom
+    13700484: Hand_Main_hammer
+    13700486: Hand_Main_pitchfork
+    13700488: Hand_Main_scythe
+    13700490: Hand_Main_sickle
+    13700492: Hand_Main_wooden_staff
+    13700494: Beard9
+    13700496: Back_Cape1
+    13700498: Back_Cape2
+    13700500: Back_Cape3
+    13700502: Beard10
+    13700504: Hair14
+    13700506: Hair15
+    13700508: Hair16
+    13700510: Neck_AmuletTest
+    13700512: Female_Legs_Samurai1
+    13700514: Female_Legs_Samurai2
+    13700516: Female_Torso_Samurai1
+    13700518: Female_Torso_Samurai2
+    13700520: Hand_Main_Katana
+    13700522: Head_Samurai1
+    13700524: Head_Samurai2
+    13700526: Head_SamuraiMask
+    13700528: Male_Legs_Samurai1
+    13700530: Male_Legs_Samurai2
+    13700532: Male_Torso_Samurai1
+    13700534: Male_Torso_Samurai2
+    13700536: Female_Feet_SamuraiSandal
+    13700538: Male_Feet_SamuraiSandal
+    13700540: Female_Legs_Tunic
+    13700542: Female_Legs_WorkerClothes
+    13700544: Female_Torso_Tunic
+    13700546: Female_Torso_WorkerClothes
+    13700548: Male_Legs_Tunic
+    13700550: Male_Legs_WorkerClothes
+    13700552: Male_Torso_Tunic
+    13700554: Male_Torso_WorkerClothes
+    13700556: Female_Feet_Sandal
+    13700558: Female_Legs_RomanArmor1
+    13700560: Female_Legs_RomanArmor2
+    13700562: Female_Legs_RomanRobe
+    13700564: Female_Torso_RomanArmor1
+    13700566: Female_Torso_RomanArmor2
+    13700568: Female_Torso_RomanRobe
+    13700570: Hand_Off_RomanShield
+    13700572: Head_GladiatorHelmet
+    13700574: Head_LeafCrown
+    13700576: Head_RomanHelmet
+    13700578: Head_RomanHelmet2
+    13700580: Head_RomanHelmet3
+    13700582: Male_Feet_Sandal
+    13700584: Male_Legs_RomanArmor1
+    13700586: Male_Legs_RomanArmor2
+    13700588: Male_Legs_RomanRobe
+    13700590: Male_Torso_RomanArmor1
+    13700592: Male_Torso_RomanArmor2
+    13700594: Male_Torso_RomanRobe
+    13700596: AMale_Body_Head6
+    13700598: AMale_Body_HeadBoy1
+    13700600: AFemale_Body_Girl1
+    13700602: Accessory_EarringHoop
+    13700604: Accessory_EarringsPearl
+    13700606: Back_BackPack
+    13700608: Female_Neck_AmuletJewel
+    13700610: Female_Neck_AmuletMetal
+    13700612: Female_Neck_AmuletString
+    13700614: Head_FaceMask
+    13700616: Head_PartyHat
+    13700618: Head_TopHat
+    13700620: Male_Neck_AmuletJewel
+    13700622: Male_Neck_AmuletMetal
+    13700624: Male_Neck_AmuletString
+    13700626: AFemale_Body_Head6
+    13700628: AFemale_Body_Head7
+    13700630: AFemale_Body_Head8
+    13700632: AFemale_Body_Head9
+    13700634: AMale_Body_Head7
+    13700636: AMale_Body_Head8
+    13700638: AMale_Body_Head9
+    13700640: Female_Feet_BootsPirate
+    13700642: Female_Legs_Pirate1
+    13700644: Female_Legs_Pirate2
+    13700646: Female_Torso_Pirate1
+    13700648: Female_Torso_Pirate2
+    13700650: Head_Bandana
+    13700652: Head_HatPirate
+    13700654: Male_Feet_BootsPirate
+    13700656: Male_Legs_Pirate1
+    13700658: Male_Legs_Pirate2
+    13700660: Male_Torso_Pirate1
+    13700662: Male_Torso_Pirate2
+    13700664: AFemale_Body_Head6_bu
+    13700666: AFemale_Body_Head7_bu
+    13700668: AMale_Body_Head6_bu
+    13700670: AMale_Body_Head7_bu
+    13700672: AFemale_Body_Head9_bu
+    13700674: AMale_Body_Head8.001
+    13700676: AMale_Body_Head9_bu
+    13700678: Hand_Main_Cutlass
+    13700680: Feet_FishermanShoes
+    13700682: Female_Torso_FishermanTop
+    13700684: Hand_Main_FishingRod
+    13700686: Hand_Main_Harpoon
+    13700688: Hands_FishermanGloves
+    13700690: Head_FishermanHat
+    13700692: Legs_FishermanBottom
+    13700694: Male_Torso_FishermanTop
+    13700696: Head_ChefHat
+    2186277476908879412: ImportLogs
+  externalObjects: {}
+  materials:
+    importMaterials: 0
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    preserveHierarchy: 0
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    previousCalculatedGlobalScale: 0.01
+    hasPreviousCalculatedGlobalScale: 1
+  tangentSpace:
+    normalSmoothAngle: 80
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 3
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 2
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human:
+    - boneName: Hip
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Thigh.L
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Thigh.R
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Leg.L
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Leg.R
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Foot.L
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Foot.R
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Spine
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Chest
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Shoulder.L
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Shoulder.R
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Arm.L
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Arm.R
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ForeArm.L
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: ForeArm.R
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Hand.L
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Hand.R
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Toe.L
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Toe.R
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Thumb1.L
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Thumb2.L
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Thumb3.L
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Finger1.L
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Finger2.L
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Fingers1.L
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Fingers2.L
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Thumb1.R
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Thumb2.R
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Thumb3.R
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Finger1.R
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Finger2.R
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Fingers1.R
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: Fingers2.R
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: Human(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Hemi.001
+      parentName: Human(Clone)
+      position: {x: 0.04144807, y: 7.642803, z: -3.2422063}
+      rotation: {x: 0.5307253, y: 0, z: 0, w: 0.8475439}
+      scale: {x: 100, y: 99.99999, z: 99.99999}
+    - name: Hemi
+      parentName: Human(Clone)
+      position: {x: 0.04144807, y: 3.8568041, z: 3.599974}
+      rotation: {x: 0.98132855, y: 0, z: 0, w: 0.19233893}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Armature
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hip
+      parentName: Armature
+      position: {x: -3.4236802e-12, y: 0.0007682369, z: 0.01838616}
+      rotation: {x: 0.7058626, y: 4.8004017e-18, z: -6.218025e-11, w: 0.7083489}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: Spine
+      parentName: Hip
+      position: {x: -7.1857864e-14, y: 0.0029670077, z: 0.000040427632}
+      rotation: {x: -0.0024531658, y: 0.00012193665, z: 0.00018544463, w: 0.99999696}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: Chest
+      parentName: Spine
+      position: {x: 5.638867e-13, y: 0.0029897788, z: 2.8173037e-11}
+      rotation: {x: 0.009992856, y: -0.00023481862, z: -0.0003167075, w: 0.99995}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: Neck
+      parentName: Chest
+      position: {x: -0.00000022919441, y: 0.004554482, z: -0.00023435736}
+      rotation: {x: -0.025504801, y: 0.014379009, z: -0.00026205587, w: 0.99957126}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: Head
+      parentName: Neck
+      position: {x: -1.7743673e-12, y: 0.0014100833, z: 7.469565e-11}
+      rotation: {x: -0.0003289719, y: 0.99968135, z: 0.020818414, w: 0.014272459}
+      scale: {x: 0.99999994, y: 1.0000001, z: 0.9999999}
+    - name: Head_end
+      parentName: Head
+      position: {x: -0, y: 0.004121199, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Shoulder.L
+      parentName: Chest
+      position: {x: -0.0018028347, y: 0.004077257, z: -0.00033493343}
+      rotation: {x: -0.5845007, y: 0.58585346, z: 0.39613065, w: 0.39776275}
+      scale: {x: 0.99999976, y: 0.9999999, z: 1}
+    - name: Arm.L
+      parentName: Shoulder.L
+      position: {x: 6.438495e-10, y: 0.0020627358, z: -1.9208528e-10}
+      rotation: {x: -0.003176434, y: 0.471154, z: 0.0007872444, w: 0.8820449}
+      scale: {x: 1.0000001, y: 0.9999997, z: 0.99999976}
+    - name: ForeArm.L
+      parentName: Arm.L
+      position: {x: 0.0000000012514647, y: 0.0042401613, z: -1.862645e-10}
+      rotation: {x: 0.0020695543, y: 0.07031534, z: -0.0023400632, w: 0.99751997}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Hand.L
+      parentName: ForeArm.L
+      position: {x: -9.3132255e-12, y: 0.005150996, z: -3.7573045e-10}
+      rotation: {x: 0.000104329, y: 0.029129457, z: 0.0019025083, w: 0.9995738}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: Fingers1.L
+      parentName: Hand.L
+      position: {x: 1.4266462e-10, y: 0.0020129008, z: 2.3983374e-11}
+      rotation: {x: 0.00000037041923, y: -0.69877166, z: -0.000000361833, w: 0.7153448}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Fingers2.L
+      parentName: Fingers1.L
+      position: {x: 9.266223e-11, y: 0.0008937848, z: -5.725114e-10}
+      rotation: {x: 4.6980914e-17, y: 0.00000007357448, z: 3.480018e-17, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Fingers2.L_end
+      parentName: Fingers2.L
+      position: {x: -0, y: 0.00070047495, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Finger1.L
+      parentName: Hand.L
+      position: {x: -0.000016635084, y: 0.0020292997, z: -0.00071042}
+      rotation: {x: -0.0000005606618, y: -0.6970434, z: 0.00000058786526, w: 0.7170289}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Finger2.L
+      parentName: Finger1.L
+      position: {x: 3.929017e-12, y: 0.00087191846, z: 9.114443e-11}
+      rotation: {x: 0.0000007236048, y: 0.006605889, z: -0.00007126243, w: 0.9999782}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Finger2.L_end
+      parentName: Finger2.L
+      position: {x: -0, y: 0.00065358635, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Thumb1.L
+      parentName: Hand.L
+      position: {x: -0.000016932672, y: 0.000486057, z: -0.0007213845}
+      rotation: {x: -0.30665335, y: -0.6299059, z: 0.31654227, w: 0.639518}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: Thumb2.L
+      parentName: Thumb1.L
+      position: {x: -0.0000000013411044, y: 0.0006998786, z: 6.765185e-10}
+      rotation: {x: 0.000031145886, y: 0.0040088426, z: 0.0072636637, w: 0.9999656}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: Thumb3.L
+      parentName: Thumb2.L
+      position: {x: 9.895302e-10, y: 0.0005484067, z: 0.0000000024132167}
+      rotation: {x: -0.0000018752037, y: 0.00018770686, z: -0.021838471, w: 0.9997615}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1}
+    - name: Thumb3.L_end
+      parentName: Thumb3.L
+      position: {x: -0, y: 0.0006332696, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Shoulder.R
+      parentName: Chest
+      position: {x: 0.0018027667, y: 0.004078202, z: -0.00033574688}
+      rotation: {x: 0.5844364, y: 0.5859169, z: 0.39589456, w: -0.39799875}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: Arm.R
+      parentName: Shoulder.R
+      position: {x: -8.065399e-10, y: 0.0020627358, z: 0.0000000019127038}
+      rotation: {x: -0.0031764405, y: -0.4711541, z: -0.0007872395, w: 0.8820449}
+      scale: {x: 0.9999999, y: 0.9999999, z: 1}
+    - name: ForeArm.R
+      parentName: Arm.R
+      position: {x: -0.0000000011431984, y: 0.0042401594, z: -3.4458936e-10}
+      rotation: {x: 0.0020695545, y: -0.070315324, z: 0.0023400642, w: 0.99751997}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: Hand.R
+      parentName: ForeArm.R
+      position: {x: -4.1909514e-11, y: 0.005150997, z: 8.5565256e-11}
+      rotation: {x: 0.00010432946, y: -0.029129453, z: -0.001902509, w: 0.9995738}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: Fingers1.R
+      parentName: Hand.R
+      position: {x: 0.0000000021405053, y: 0.0020129012, z: 1.0290364e-10}
+      rotation: {x: 0.00000037041565, y: 0.6987717, z: 0.00000036183457, w: 0.7153447}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Fingers2.R
+      parentName: Fingers1.R
+      position: {x: 6.2231435e-11, y: 0.0008937829, z: -6.931431e-10}
+      rotation: {x: 0.000000084674284, y: -0.00000016577542, z: -6.459201e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Fingers2.R_end
+      parentName: Fingers2.R
+      position: {x: -0, y: 0.00070047495, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Thumb1.R
+      parentName: Hand.R
+      position: {x: 0.000016935022, y: 0.00048605996, z: -0.00072138425}
+      rotation: {x: -0.3066533, y: 0.6299059, z: -0.31654227, w: 0.6395181}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1}
+    - name: Thumb2.R
+      parentName: Thumb1.R
+      position: {x: 6.239861e-10, y: 0.0006998783, z: 3.3396644e-10}
+      rotation: {x: 0.00003116206, y: -0.0040089143, z: -0.007263672, w: 0.9999656}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: Thumb3.R
+      parentName: Thumb2.R
+      position: {x: 0.0000000010838266, y: 0.00054840645, z: 9.78689e-10}
+      rotation: {x: -0.0000020715202, y: -0.0001877117, z: 0.0218384, w: 0.9997615}
+      scale: {x: 0.9999998, y: 0.99999994, z: 0.99999994}
+    - name: Thumb3.R_end
+      parentName: Thumb3.R
+      position: {x: -0, y: 0.0006332696, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Finger1.R
+      parentName: Hand.R
+      position: {x: 0.00001663743, y: 0.0020293016, z: -0.0007104198}
+      rotation: {x: -0.00000056066426, y: 0.6970435, z: -0.0000005878651, w: 0.71702886}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Finger2.R
+      parentName: Finger1.R
+      position: {x: -9.181348e-12, y: 0.0008719191, z: 3.7154547e-11}
+      rotation: {x: 0.00000089296276, y: -0.0066059805, z: 0.00007126148, w: 0.9999782}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: Finger2.R_end
+      parentName: Finger2.R
+      position: {x: -0, y: 0.00065358635, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Thigh.L
+      parentName: Hip
+      position: {x: -0.0022503987, y: -0.0014952598, z: -0.0000619069}
+      rotation: {x: 0.9982214, y: -0.0007429506, z: -0.059608012, w: 0.0006570699}
+      scale: {x: 1.0000015, y: 1.0000004, z: 1.0000001}
+    - name: Leg.L
+      parentName: Thigh.L
+      position: {x: 6.286427e-11, y: 0.0072624157, z: -4.1909514e-11}
+      rotation: {x: 0.0026289439, y: 0.002078332, z: -0.0010597477, w: 0.99999386}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: Foot.L
+      parentName: Leg.L
+      position: {x: 3.0331647e-11, y: 0.009186572, z: -1.2565579e-10}
+      rotation: {x: -0.012204516, y: 0.71775883, z: -0.6927796, w: -0.06877335}
+      scale: {x: 0.9999998, y: 1.0000001, z: 1}
+    - name: Toe.L
+      parentName: Foot.L
+      position: {x: 2.1798768e-10, y: 0.0026725796, z: 5.122274e-11}
+      rotation: {x: 0.019897187, y: -0.038676452, z: -0.0031158032, w: 0.9990488}
+      scale: {x: 1, y: 0.99999976, z: 0.99999994}
+    - name: Toe.L_end
+      parentName: Toe.L
+      position: {x: -0, y: 0.0012005401, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Thigh.R
+      parentName: Hip
+      position: {x: 0.0022503987, y: -0.0014952598, z: -0.0000619069}
+      rotation: {x: 0.9982214, y: 0.0007429506, z: 0.059608016, w: 0.00065706985}
+      scale: {x: 1.0000015, y: 1.0000004, z: 1}
+    - name: Leg.R
+      parentName: Thigh.R
+      position: {x: 7.683411e-11, y: 0.007262416, z: -9.3132255e-12}
+      rotation: {x: 0.0026289439, y: -0.002078332, z: 0.0010597477, w: 0.99999386}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: Foot.R
+      parentName: Leg.R
+      position: {x: -4.904905e-11, y: 0.009186574, z: -1.6276316e-10}
+      rotation: {x: 0.012204529, y: 0.71775883, z: -0.69277966, w: 0.06877335}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1.0000001}
+    - name: Toe.R
+      parentName: Foot.R
+      position: {x: -2.0430889e-10, y: 0.0026725798, z: 8.381903e-11}
+      rotation: {x: 0.019897185, y: 0.03867645, z: 0.0031158035, w: 0.9990488}
+      scale: {x: 1.0000001, y: 0.9999998, z: 1}
+    - name: Toe.R_end
+      parentName: Toe.R
+      position: {x: -0, y: 0.0012005401, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Head_ChefHat
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.687443, y: 21.687443, z: 21.687443}
+    - name: Female_Torso_FishermanTop
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Hand_Main_FishingRod
+      parentName: Human(Clone)
+      position: {x: 1.5689639, y: 2.811226, z: -0.6507441}
+      rotation: {x: -0.033240255, y: -0.036275376, z: 0.67477196, w: 0.73638445}
+      scale: {x: 99.99999, y: 100, z: 100.00001}
+    - name: Hand_Main_Harpoon
+      parentName: Human(Clone)
+      position: {x: 1.5001706, y: 2.8069942, z: -0.6391415}
+      rotation: {x: -0.00000009735359, y: 0, z: -0, w: 1}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Male_Torso_FishermanTop
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Hands_FishermanGloves
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Head_FishermanHat
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Legs_FishermanBottom
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Feet_FishermanShoes
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Hand_Main_Cutlass
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -2.0807127e-14, y: 1, z: -0.00000008146034, w: -0.00000019470718}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AMale_Body_Head9
+      parentName: Human(Clone)
+      position: {x: -0.000014621764, y: 3.2461843, z: -0.06842631}
+      rotation: {x: -0.024458036, y: -6.2311364e-25, z: -5.430793e-18, w: 0.99970084}
+      scale: {x: 0.19066444, y: 0.19267946, z: 0.19066839}
+    - name: AFemale_Body_Head9
+      parentName: Human(Clone)
+      position: {x: -1.1481522e-26, y: 3.2373617, z: -0.065709405}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.20306408, y: 0.20306408, z: 0.1936581}
+    - name: AMale_Body_Head7
+      parentName: Human(Clone)
+      position: {x: 0.0047009545, y: 3.2490892, z: -0.07312923}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.19472694, y: 0.19472694, z: 0.19472694}
+    - name: AMale_Body_Head6
+      parentName: Human(Clone)
+      position: {x: 0.0047620004, y: 3.249084, z: -0.07326155}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.19152693, y: 0.19152693, z: 0.19152693}
+    - name: AFemale_Body_Head7
+      parentName: Human(Clone)
+      position: {x: 1.5709056e-11, y: 3.2564144, z: -0.057892345}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.19031952, y: 0.19728132, z: 0.18622032}
+    - name: AFemale_Body_Head6
+      parentName: Human(Clone)
+      position: {x: 2.726643e-10, y: 3.2386968, z: -0.063006416}
+      rotation: {x: 0.066054106, y: -2.1459862e-24, z: 1.4666945e-17, w: 0.9978161}
+      scale: {x: 28.3168, y: 28.896286, z: 27.127262}
+    - name: AFemale_Body_Head8
+      parentName: Human(Clone)
+      position: {x: -2.725553e-10, y: 3.2367294, z: -0.055561192}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.2066, y: 0.2066, z: 0.2066}
+    - name: AMale_Body_Head8
+      parentName: Human(Clone)
+      position: {x: 0.0043045506, y: 3.2475197, z: -0.07105972}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.18926111, y: 0.18926111, z: 0.18926111}
+    - name: AMale_Body_Head9_bu
+      parentName: Human(Clone)
+      position: {x: 0.0001267721, y: 3.2465355, z: -0.07083459}
+      rotation: {x: 0.000000081460335, y: 0, z: -0, w: 1}
+      scale: {x: 0.1902506, y: 0.1902506, z: 0.1902506}
+    - name: AFemale_Body_Head9_bu
+      parentName: Human(Clone)
+      position: {x: 0.000058640726, y: 3.2361445, z: -0.056349985}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.20661426, y: 0.20661426, z: 0.20661426}
+    - name: AMale_Body_Head7_bu
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000000081460335, y: 0, z: -0, w: 1}
+      scale: {x: 100, y: 100, z: 100}
+    - name: AFemale_Body_Head7_bu
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000000081460335, y: 0, z: -0, w: 1}
+      scale: {x: 100, y: 100, z: 100}
+    - name: AFemale_Body_Head6_bu
+      parentName: Human(Clone)
+      position: {x: -0.0009402707, y: 3.2271216, z: -0.06417448}
+      rotation: {x: 0.034782395, y: 4.1341258e-24, z: 7.723218e-18, w: 0.99939495}
+      scale: {x: 31.374859, y: 31.326561, z: 28.127129}
+    - name: Female_Torso_Pirate2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.022078, y: 22.022078, z: 22.022078}
+    - name: Male_Torso_Pirate2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.022078, y: 22.022078, z: 22.022078}
+    - name: Female_Legs_Pirate2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.022078, y: 22.022078, z: 22.022078}
+    - name: Male_Legs_Pirate2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.022078, y: 22.022078, z: 22.022078}
+    - name: Female_Torso_Pirate1
+      parentName: Human(Clone)
+      position: {x: 0.00010358936, y: -0.2731201, z: -0.003242308}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 24.076223, y: 24.076223, z: 24.076223}
+    - name: Female_Legs_Pirate1
+      parentName: Human(Clone)
+      position: {x: 0.00010358936, y: -0.2731201, z: -0.003242308}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 24.076223, y: 24.076223, z: 24.076223}
+    - name: Female_Feet_BootsPirate
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.123976186, y: 0.123976186, z: 0.123976186}
+    - name: Male_Feet_BootsPirate
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.123976186, y: 0.123976186, z: 0.123976186}
+    - name: Head_HatPirate
+      parentName: Human(Clone)
+      position: {x: 0.00026783574, y: -0.70109, z: 0.34805584}
+      rotation: {x: -0.73658043, y: 0, z: -0, w: 0.67634994}
+      scale: {x: 27.524006, y: 27.524006, z: 27.524006}
+    - name: Head_Bandana
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 24.076223, y: 24.076223, z: 24.076223}
+    - name: Male_Legs_Pirate1
+      parentName: Human(Clone)
+      position: {x: 0.00010358936, y: -0.2731201, z: -0.003242308}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 24.076223, y: 24.076223, z: 24.076223}
+    - name: Male_Torso_Pirate1
+      parentName: Human(Clone)
+      position: {x: 0.00010358936, y: -0.2731201, z: -0.003242308}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 24.076223, y: 24.076223, z: 24.076223}
+    - name: Head_TopHat
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.013575568, z: -0.06710132}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.331133, y: 21.331133, z: 21.331133}
+    - name: Accessory_EarringHoop
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: -0.06280665}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 19.985653, y: 21.742844, z: 21.742844}
+    - name: Accessory_EarringsPearl
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.84359, y: 21.84359, z: 21.84359}
+    - name: Male_Neck_AmuletString
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.893082, y: 21.893082, z: 21.893082}
+    - name: Male_Neck_AmuletMetal
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Female_Neck_AmuletMetal
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Female_Neck_AmuletString
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.893082, y: 21.893082, z: 21.893082}
+    - name: Head_FaceMask
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: -0.06732189}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.927614, y: 21.927614, z: 21.927614}
+    - name: Head_PartyHat
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: -0.06407655}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.489534, y: 21.489534, z: 21.489534}
+    - name: Back_BackPack
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Female_Neck_AmuletJewel
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.893082, y: 21.893082, z: 21.893082}
+    - name: Male_Neck_AmuletJewel
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.893082, y: 21.893082, z: 21.893082}
+    - name: AFemale_Body_Girl1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.016578607, z: -0.096796}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.2786, y: 21.2786, z: 21.2786}
+    - name: AMale_Body_HeadBoy1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.402, y: 21.402, z: 21.402}
+    - name: AMale_Body_Head6_bu
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Off_RomanShield
+      parentName: Human(Clone)
+      position: {x: -1.4046274, y: 2.67563, z: 0.0000003664339}
+      rotation: {x: 0.9869041, y: 0.16130851, z: 0.000000033287737, w: 0.0000000710589}
+      scale: {x: 20.025934, y: 20.025934, z: 20.025932}
+    - name: Head_GladiatorHelmet
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.03341687, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.440481, y: 21.440481, z: 21.440481}
+    - name: Head_RomanHelmet3
+      parentName: Human(Clone)
+      position: {x: -0, y: 3.2824588, z: -0.06867881}
+      rotation: {x: -0.08929844, y: 0, z: -0, w: 0.99600494}
+      scale: {x: 18.35647, y: 29.783192, z: 19.282442}
+    - name: Female_Legs_RomanArmor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.032726005, z: 0.0029068813}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.94979, y: 20.94979, z: 20.94979}
+    - name: Female_Torso_RomanArmor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.14201403, z: -0.0011408329}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.94979, y: 20.94979, z: 20.94979}
+    - name: Male_Legs_RomanArmor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.032726005, z: 0.0029068813}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.94979, y: 20.94979, z: 20.94979}
+    - name: Male_Torso_RomanArmor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.14201403, z: -0.0011408329}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.94979, y: 20.94979, z: 20.94979}
+    - name: Female_Legs_RomanArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.76815, y: 21.76815, z: 21.76815}
+    - name: Female_Torso_RomanArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.76815, y: 21.76815, z: 21.76815}
+    - name: Male_Legs_RomanArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.76815, y: 21.76815, z: 21.76815}
+    - name: Male_Torso_RomanArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.76815, y: 21.76815, z: 21.76815}
+    - name: Head_RomanHelmet
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.25160775, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 19.933819, y: 19.933819, z: 19.933819}
+    - name: Head_RomanHelmet2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.029657492, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.293114, y: 21.293114, z: 21.293114}
+    - name: Head_LeafCrown
+      parentName: Human(Clone)
+      position: {x: -0, y: 3.3884149, z: -0.116239555}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 23.729328, y: 23.306274, z: 23.306274}
+    - name: Female_Torso_RomanRobe
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.21762463, y: 0.21762463, z: 0.21762463}
+    - name: Female_Legs_RomanRobe
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.21762463, y: 0.21762463, z: 0.21762463}
+    - name: Female_Feet_Sandal
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Feet_Sandal
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_RomanRobe
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.21762463, y: 0.21762463, z: 0.21762463}
+    - name: Male_Torso_RomanRobe
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.21762463, y: 0.21762463, z: 0.21762463}
+    - name: Female_Legs_Tunic
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22015038, y: 0.22015038, z: 0.22015038}
+    - name: Female_Torso_Tunic
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22015038, y: 0.22015038, z: 0.22015038}
+    - name: Male_Legs_Tunic
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22015038, y: 0.22015038, z: 0.22015038}
+    - name: Male_Torso_Tunic
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22015038, y: 0.22015038, z: 0.22015038}
+    - name: Female_Torso_WorkerClothes
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22001205, y: 0.22001205, z: 0.22001205}
+    - name: Female_Legs_WorkerClothes
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.6176696, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22001205, y: 0.22001205, z: 0.22001205}
+    - name: Male_Legs_WorkerClothes
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.6176696, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22001205, y: 0.22001205, z: 0.22001205}
+    - name: Male_Torso_WorkerClothes
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22001205, y: 0.22001205, z: 0.22001205}
+    - name: Male_Feet_SamuraiSandal
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Feet_SamuraiSandal
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Torso_Samurai1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Female_Torso_Samurai2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.21373329, y: 0.21373329, z: 0.21373329}
+    - name: Female_Legs_Samurai1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Female_Legs_Samurai2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.21373329, y: 0.21373329, z: 0.21373329}
+    - name: Hand_Main_Katana
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Male_Legs_Samurai2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.21373329, y: 0.21373329, z: 0.21373329}
+    - name: Male_Torso_Samurai2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.21373329, y: 0.21373329, z: 0.21373329}
+    - name: Male_Legs_Samurai1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Male_Torso_Samurai1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Samurai2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_SamuraiMask
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Head_Samurai1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hair16
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.504055, y: 21.504055, z: 21.504055}
+    - name: Hair15
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.042369183, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.76461, y: 21.76461, z: 21.76461}
+    - name: Hair14
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.561134, y: 21.561134, z: 21.561134}
+    - name: Back_Cape3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.08435421, z: -0.114273496}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.632423, y: 21.5238, z: 21.648376}
+    - name: Back_Cape2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.092726484, z: -0.10942777}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.51846, y: 21.80576, z: 21.539368}
+    - name: Back_Cape1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.29576555, z: -0.10794887}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.91759, y: 21.507982, z: 20.008102}
+    - name: Beard10
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.34770858, z: 0.015553765}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 7.6054654, y: 6.148631, z: 6.148631}
+    - name: Beard9
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0.005420476}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 6.9010572, y: 6.9010572, z: 6.9010572}
+    - name: Hand_Main_wooden_staff
+      parentName: Human(Clone)
+      position: {x: 1.5546532, y: 2.7933028, z: 0.42031813}
+      rotation: {x: 0.46873125, y: 0.52942514, z: 0.5294253, w: 0.4687311}
+      scale: {x: 132.99512, y: 132.99515, z: 132.99512}
+    - name: Hand_Main_axe
+      parentName: Human(Clone)
+      position: {x: 1.4855642, y: 2.7990887, z: 0.34751529}
+      rotation: {x: -0.00000013767881, y: 0.70710695, z: 0.7071066, w: -0.00000013767874}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Main_pitchfork
+      parentName: Human(Clone)
+      position: {x: 1.4801277, y: 2.8025143, z: 1.9541923}
+      rotation: {x: 0.7071069, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Main_sickle
+      parentName: Human(Clone)
+      position: {x: 1.5191483, y: 3.087604, z: 0.4172098}
+      rotation: {x: 1, y: -0, z: 0, w: -0.00000019470718}
+      scale: {x: 28.888363, y: 28.888363, z: 28.888363}
+    - name: Hand_Main_hammer
+      parentName: Human(Clone)
+      position: {x: 1.4885398, y: 2.7973418, z: 0.030141262}
+      rotation: {x: 0.7071069, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Main_broom
+      parentName: Human(Clone)
+      position: {x: 1.5852745, y: 2.8058314, z: -0.36044168}
+      rotation: {x: 0.46873122, y: 0.52942514, z: 0.5294254, w: 0.46873108}
+      scale: {x: 99.99999, y: 100, z: 99.99999}
+    - name: Hand_Main_scythe
+      parentName: Human(Clone)
+      position: {x: 1.482599, y: 2.7995334, z: 0.4172098}
+      rotation: {x: 0.7071069, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Female_Hands_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000011899046, y: -3.200339e-11, z: 0.000000006939407}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.018402, y: 22.018402, z: 22.018402}
+    - name: Female_Feet_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000028697752, y: -7.718479e-11, z: 0.00000001673625}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.018402, y: 22.018402, z: 22.018402}
+    - name: Female_Legs_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000011899046, y: -3.200339e-11, z: 0.000000006939407}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.018402, y: 22.018402, z: 22.018402}
+    - name: Female_Torso_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000011899046, y: -3.200339e-11, z: 0.000000006939407}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.018402, y: 22.018402, z: 22.018402}
+    - name: Male_Feet_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000028697752, y: -7.718479e-11, z: 0.00000001673625}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.018402, y: 22.018402, z: 22.018402}
+    - name: Male_Legs_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000011899046, y: -3.200339e-11, z: 0.000000006939407}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.018402, y: 22.018402, z: 22.018402}
+    - name: Head_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000011899046, y: -3.200339e-11, z: 0.000000006939407}
+      rotation: {x: 0.00000008146034, y: 0, z: -0, w: 1}
+      scale: {x: 0.22018403, y: 0.22018403, z: 0.22018403}
+    - name: Male_Hands_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000011899046, y: -3.200339e-11, z: 0.000000006939407}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.018402, y: 22.018402, z: 22.018402}
+    - name: Male_Torso_LeatherRobe
+      parentName: Human(Clone)
+      position: {x: -0.000000011899046, y: -3.200339e-11, z: 0.000000006939407}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.018402, y: 22.018402, z: 22.018402}
+    - name: Back_Quiver
+      parentName: Human(Clone)
+      position: {x: 0.04815878, y: 2.6806128, z: -0.40619558}
+      rotation: {x: -0.065903336, y: 0.15615866, z: -0.38319463, w: 0.907983}
+      scale: {x: 15.208332, y: 52.21696, z: 12.215844}
+    - name: Female_Legs_Clothes2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000000081460335, y: 0, z: -0, w: 1}
+      scale: {x: 0.22165948, y: 0.22165948, z: 0.22165948}
+    - name: Female_Torso_Clothes2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000000081460335, y: 0, z: -0, w: 1}
+      scale: {x: 0.22165948, y: 0.22165948, z: 0.22165948}
+    - name: Eyebrow_8
+      parentName: Human(Clone)
+      position: {x: 0.00014122995, y: 3.2964396, z: 0.11746453}
+      rotation: {x: -0.0000001947072, y: -0.000000081460335, z: 1, w: 0.000000043711374}
+      scale: {x: 0.68233174, y: 0.68233174, z: 0.68233174}
+    - name: Eyebrow_7
+      parentName: Human(Clone)
+      position: {x: 0.00014122995, y: 3.2964396, z: 0.11746453}
+      rotation: {x: -0.0000001947072, y: -0.000000081460335, z: 1, w: 0.000000043711374}
+      scale: {x: 0.68233174, y: 0.68233174, z: 0.68233174}
+    - name: Eyebrow_6
+      parentName: Human(Clone)
+      position: {x: 0.00014122995, y: 3.2964396, z: 0.11746453}
+      rotation: {x: -0.0000001947072, y: -0.000000081460335, z: 1, w: 0.000000043711374}
+      scale: {x: 0.68233174, y: 0.68233174, z: 0.68233174}
+    - name: Eyebrow_5
+      parentName: Human(Clone)
+      position: {x: 0.00014122995, y: 3.2964396, z: 0.11746453}
+      rotation: {x: -0.0000001947072, y: -0.000000081460335, z: 1, w: 0.000000043711374}
+      scale: {x: 0.68233174, y: 0.68233174, z: 0.68233174}
+    - name: Eyebrow_4
+      parentName: Human(Clone)
+      position: {x: 0.00014122995, y: 3.2964396, z: 0.11746453}
+      rotation: {x: -0.0000001947072, y: -0.000000081460335, z: 1, w: 0.000000043711374}
+      scale: {x: 0.68233174, y: 0.68233174, z: 0.68233174}
+    - name: Eyebrow_3
+      parentName: Human(Clone)
+      position: {x: 0.00014122995, y: 3.2964396, z: 0.11746453}
+      rotation: {x: -0.0000001947072, y: -0.000000081460335, z: 1, w: 0.000000043711374}
+      scale: {x: 0.68233174, y: 0.68233174, z: 0.68233174}
+    - name: Eyebrow_2
+      parentName: Human(Clone)
+      position: {x: 0.00014122995, y: 3.2964396, z: 0.11746453}
+      rotation: {x: -0.0000001947072, y: -0.000000081460335, z: 1, w: 0.000000043711374}
+      scale: {x: 0.68233174, y: 0.68233174, z: 0.68233174}
+    - name: Beard8
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.088183515, z: 0.009678326}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 8.2961235, y: 6.706991, z: 6.706991}
+    - name: Beard7
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 8.516903, y: 6.8854795, z: 6.8854795}
+    - name: Beard6
+      parentName: Human(Clone)
+      position: {x: 2.2213702e-25, y: 0.12978475, z: 0.014232896}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 8.186826, y: 6.61863, z: 6.61863}
+    - name: Beard5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.032672524, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 8.598523, y: 6.82948, z: 6.82948}
+    - name: Beard4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.0000012207031, z: 0.004290968}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 8.576766, y: 6.933877, z: 6.933877}
+    - name: Beard3
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.03954207, z: 0.00001654774}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 8.630709, y: 7.340231, z: 6.9774866}
+    - name: Beard2
+      parentName: Human(Clone)
+      position: {x: -0, y: 1.3646446e-15, z: 0.000000008376129}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 8.256019, y: 6.92693, z: 6.92693}
+    - name: Beard1
+      parentName: Human(Clone)
+      position: {x: -5.202329e-14, y: 0.10057783, z: 0.00000064074993}
+      rotation: {x: -0.7071069, y: -1.6084454e-16, z: 1.8861716e-14, w: 0.7071067}
+      scale: {x: 8.308085, y: 6.7166605, z: 6.7166605}
+    - name: Female_dress_white_red
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.2204444, y: 0.2204444, z: 0.2204444}
+    - name: Female_dress_white_brown
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.2204444, y: 0.2204444, z: 0.2204444}
+    - name: Female_dress_white_black
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.2204444, y: 0.2204444, z: 0.2204444}
+    - name: Female_dress_red
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.2204444, y: 0.2204444, z: 0.2204444}
+    - name: Female_dress_black_red
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.2204444, y: 0.2204444, z: 0.2204444}
+    - name: Female_dress_blue
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.2204444, y: 0.2204444, z: 0.2204444}
+    - name: Female_dress_red_black
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.2204444, y: 0.2204444, z: 0.2204444}
+    - name: Female_Feet_LacedShoes
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_dress_white
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.00000008146035, y: 0, z: -0, w: 1}
+      scale: {x: 0.2204444, y: 0.2204444, z: 0.2204444}
+    - name: Hair13
+      parentName: Human(Clone)
+      position: {x: 0.004780352, y: 3.5318792, z: -0.0027423166}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 19.985374, y: 19.985374, z: 19.985374}
+    - name: Hair12
+      parentName: Human(Clone)
+      position: {x: -0.000096, y: 3.289765, z: 0.026475023}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.878456, y: 17.230446, z: 21.878456}
+    - name: Hair11
+      parentName: Human(Clone)
+      position: {x: -0.0052185655, y: 3.3637166, z: 0.026475016}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20, y: 20, z: 20}
+    - name: Hair10
+      parentName: Human(Clone)
+      position: {x: -0, y: 3.2798507, z: -0.010957}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20, y: 20, z: 20}
+    - name: Hair9
+      parentName: Human(Clone)
+      position: {x: -0, y: 3.2445498, z: -0.010957}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.002926, y: 20.002926, z: 20.002926}
+    - name: AFemale_Body_Neck
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Back_ElfQuiver
+      parentName: Human(Clone)
+      position: {x: 0.026661605, y: 2.6258538, z: -0.37622064}
+      rotation: {x: -0.02133418, y: 0.115685545, z: -0.38235012, w: 0.91649884}
+      scale: {x: 11.785901, y: 40.46624, z: 9.466833}
+    - name: Female_Legs_Robe5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.394316, y: 22.394316, z: 22.394316}
+    - name: Female_Torso_Robe5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.642225, y: 21.642225, z: 21.642225}
+    - name: Head_Robe5
+      parentName: Human(Clone)
+      position: {x: -0.035096813, y: 3.5243082, z: -0.15304871}
+      rotation: {x: -0.80705744, y: -0.045048337, z: 0.05987401, w: 0.5856996}
+      scale: {x: 16.857063, y: 16.857067, z: 29.040356}
+    - name: Male_Legs_Robe5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.394316, y: 22.394316, z: 22.394316}
+    - name: Male_Torso_Robe5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.642225, y: 21.642225, z: 21.642225}
+    - name: Head_Robe4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.636269, y: 21.594164, z: 21.594164}
+    - name: Female_Legs_Robe4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.937513, y: 21.937513, z: 21.937513}
+    - name: Female_Torso_Robe4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_Robe4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.937513, y: 21.937513, z: 21.937513}
+    - name: Male_Torso_Robe4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Legs_Robe3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.9407, y: 21.9407, z: 21.9407}
+    - name: Male_Legs_Robe3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.9407, y: 21.9407, z: 21.9407}
+    - name: Female_Torso_Robe3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Torso_Robe3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Head_Robe2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.328682, y: 21.2723, z: 21.2723}
+    - name: Male_Legs_Robe2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.089521825, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.2723, y: 21.2723, z: 21.2723}
+    - name: Male_Torso_Robe2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.108717725, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.053625, y: 21.053625, z: 21.053625}
+    - name: Female_Torso_Robe2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.108717725, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.053625, y: 21.053625, z: 21.053625}
+    - name: Female_Legs_Robe2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.089521825, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.2723, y: 21.2723, z: 21.2723}
+    - name: Female_Legs_LeatherArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.934227, y: 21.934227, z: 21.934227}
+    - name: Female_Torso_LeatherArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.934227, y: 21.934227, z: 21.934227}
+    - name: Female_Legs_ElfArmor
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.14241719, z: 1.7763568e-15}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.131317, y: 22.131317, z: 22.131317}
+    - name: Female_Torso_ElfArmor
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.131317, y: 22.131317, z: 22.131317}
+    - name: Male_Torso_ElfArmor
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.131317, y: 22.131317, z: 22.131317}
+    - name: Male_Legs_ElfArmor
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.14241719, z: 1.7763568e-15}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.131317, y: 22.131317, z: 22.131317}
+    - name: Head_ElfArmor
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.26149163, z: 0.00412791}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 23.058083, y: 23.058083, z: 23.058083}
+    - name: Female_Legs_PlateArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.1633267, z: 0.004766234}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 23.339132, y: 23.339132, z: 23.339132}
+    - name: Female_Torso_PlateArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.1633267, z: 0.004766234}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 23.339132, y: 23.339132, z: 23.339132}
+    - name: Male_Legs_LeatherArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.934227, y: 21.934227, z: 21.934227}
+    - name: Male_Torso_LeatherArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.934227, y: 21.934227, z: 21.934227}
+    - name: Male_Legs_PlateArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.1633267, z: 0.004766234}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 23.339132, y: 23.339132, z: 23.339132}
+    - name: Male_Torso_PlateArmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.1633267, z: 0.004766234}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 23.339132, y: 23.339132, z: 23.339132}
+    - name: Hair8
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.03280475, z: 0.019284379}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 4.9836116, y: 4.9836116, z: 4.9836116}
+    - name: Hair7
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 4.9446154, y: 4.9446154, z: 4.9446154}
+    - name: AFemale_Body_Head5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.016578607, z: -0.096796}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.2786, y: 21.2786, z: 21.2786}
+    - name: AFemale_Body_Head4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.016578607, z: -0.096796}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.2786, y: 21.2786, z: 21.2786}
+    - name: AFemale_Body_Head3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.016578607, z: -0.096796}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.2786, y: 21.2786, z: 21.2786}
+    - name: AFemale_Body_Head2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.016578605, z: -0.096796}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.2786, y: 21.27859, z: 21.27859}
+    - name: AMale_Body_Head5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.402, y: 21.402, z: 21.402}
+    - name: AMale_Body_Head4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.402, y: 21.402, z: 21.402}
+    - name: AMale_Body_Head3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.402, y: 21.402, z: 21.402}
+    - name: AMale_Body_Head2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.402, y: 21.402023, z: 21.402023}
+    - name: Hand_Main_Staff2
+      parentName: Human(Clone)
+      position: {x: 1.483627, y: 2.8103414, z: 1.0164073}
+      rotation: {x: 0.00000013767877, y: 0.7071068, z: 0.70710677, w: -0.00000013767878}
+      scale: {x: 42.948627, y: 42.948627, z: 42.948627}
+    - name: Hand_Main_Staff
+      parentName: Human(Clone)
+      position: {x: 1.483627, y: 2.8103414, z: 1.0164073}
+      rotation: {x: 0.00000013767877, y: 0.7071068, z: 0.70710677, w: -0.00000013767878}
+      scale: {x: 42.948627, y: 42.948627, z: 42.948627}
+    - name: Hand_Off_Shield2
+      parentName: Human(Clone)
+      position: {x: -1.6602228, y: 2.924653, z: 0.0000005352249}
+      rotation: {x: 0.000000011197026, y: -0.000000031609744, z: 0.25746885, w: 0.9662866}
+      scale: {x: 8.168738, y: 0.8994879, z: 8.16874}
+    - name: Hand_Off_Shield3
+      parentName: Human(Clone)
+      position: {x: -1.4788297, y: 2.5196257, z: -0.37128204}
+      rotation: {x: -0.23681572, y: 0.9715546, z: 0.00000010891636, w: -0.00000047235523}
+      scale: {x: 374.39395, y: 374.39395, z: 374.39395}
+    - name: Hand_Off_Shield1
+      parentName: Human(Clone)
+      position: {x: -1.4950471, y: 2.929474, z: 0.0000004131863}
+      rotation: {x: 0.000000018154086, y: -0.00000001818533, z: 0.15680066, w: 0.9876303}
+      scale: {x: 17.932346, y: 0.84050566, z: 17.932343}
+    - name: Hand_Main_halberd
+      parentName: Human(Clone)
+      position: {x: 1.4854606, y: 2.8103414, z: -0.748511}
+      rotation: {x: 0.7071069, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Hand_Main_Dagger
+      parentName: Human(Clone)
+      position: {x: 1.4888436, y: 2.7969315, z: 0.12440009}
+      rotation: {x: -0.00000013767877, y: 0.7071068, z: 0.70710677, w: 0.00000013767878}
+      scale: {x: 14.268067, y: 14.268067, z: 6.4582257}
+    - name: Hand_Off_Bow3
+      parentName: Human(Clone)
+      position: {x: -1.1040267, y: 2.7596178, z: -0.08558471}
+      rotation: {x: 0.7071068, y: -0.000000053385072, z: 0.7071067, w: 0.000000053385083}
+      scale: {x: 2.0701857, y: 2.0356817, z: 2.0356812}
+    - name: Hand_Off_Bow2
+      parentName: Human(Clone)
+      position: {x: -1.028515, y: 2.8094802, z: -0.08558471}
+      rotation: {x: 0.7071068, y: -0.000000053385072, z: 0.7071067, w: 0.000000053385083}
+      scale: {x: 1.7909786, y: 2.0356817, z: 2.0356812}
+    - name: Hand_Main_Crossbow
+      parentName: Human(Clone)
+      position: {x: 1.4858313, y: 2.830978, z: 0.4773586}
+      rotation: {x: -0.5, y: 0.5000001, z: 0.50000006, w: -0.49999997}
+      scale: {x: 0.7182813, y: 27.035809, z: 0.7182814}
+    - name: Hair5
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.036680028, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 4.99158, y: 4.99158, z: 4.99158}
+    - name: Hair4
+      parentName: Human(Clone)
+      position: {x: -0.000000029802322, y: -1.5724435, z: 0.000000007450581}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 5.3231997, y: 5.3231997, z: 5.3231997}
+    - name: Hair3
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.8324516, z: 0.000000007450581}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 5.3231997, y: 5.3231997, z: 5.3231997}
+    - name: Hair2
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.275665, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 5.3231997, y: 5.3231997, z: 5.3231997}
+    - name: Hair1
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.275665, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 5.3231997, y: 5.323247, z: 5.323247}
+    - name: Hair6
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 23.050602, y: 23.050602, z: 23.050602}
+    - name: Female_Legs_Clothes5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.012066, y: 22.012066, z: 22.012066}
+    - name: Female_Torso_Clothes5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.012066, y: 22.012066, z: 22.012066}
+    - name: Male_Legs_Clothes5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.012066, y: 22.012066, z: 22.012066}
+    - name: Male_Torso_Clothes5
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.012066, y: 22.012066, z: 22.012066}
+    - name: Head_Monk
+      parentName: Human(Clone)
+      position: {x: -0, y: -0.052215718, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.814415, y: 21.780582, z: 21.780582}
+    - name: Female_Legs_Clothes4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.234947, y: 22.234947, z: 22.234947}
+    - name: Female_Torso_Clothes4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.234947, y: 22.234947, z: 22.234947}
+    - name: Male_Legs_Clothes4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.234947, y: 22.234947, z: 22.234947}
+    - name: Male_Torso_Clothes4
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 22.234947, y: 22.234947, z: 22.234947}
+    - name: Male_Legs_Clothes2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000000081460335, y: 0, z: -0, w: 1}
+      scale: {x: 0.22165948, y: 0.22165948, z: 0.22165948}
+    - name: Male_Torso_Clothes2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0.000000081460335, y: 0, z: -0, w: 1}
+      scale: {x: 0.22165948, y: 0.22165948, z: 0.22165948}
+    - name: Female_Torso_Tabard1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 204.81367, y: 204.81367, z: 204.81367}
+    - name: Female_Torso_Robe1
+      parentName: Human(Clone)
+      position: {x: -0, y: 1.9011847, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Torso_Gamberson
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 210.01952, y: 210.01952, z: 210.01952}
+    - name: Female_Torso_Armor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 215.45267, y: 215.45267, z: 215.45267}
+    - name: Female_Legs_Monk
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Female_Torso_Monk
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Male_Torso_Monk
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Male_Legs_Monk
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: ReferenceMesh
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Legs_Clothes1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Torso_Clothes1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_Clothes1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Torso_Clothes1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Feet_Clothes3Boots
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Feet_Lightarmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Feet_Prospector
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Feet_TabardBoots
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 204.81367, y: 204.81367, z: 204.81367}
+    - name: Female_Feet_Armor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 215.45267, y: 215.45267, z: 215.45267}
+    - name: Female_Feet_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 209.5283, y: 209.5283, z: 209.5283}
+    - name: Female_Legs_Clothes3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Legs_Gamberson
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 210.01952, y: 210.01952, z: 210.01952}
+    - name: Female_Legs_Robe1
+      parentName: Human(Clone)
+      position: {x: -0, y: 1.9108174, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 33.895664, y: 33.895664, z: 33.895664}
+    - name: Female_Legs_Tabard1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 204.81367, y: 204.81367, z: 204.81367}
+    - name: Female_Legs_Armor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 215.45267, y: 215.45267, z: 215.45267}
+    - name: Female_Legs_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 209.5283, y: 209.5283, z: 209.5283}
+    - name: AFemale_Body_Head_old
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Head_Armor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.6152573, z: -0.07731508}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 170.58879, y: 170.58879, z: 170.58879}
+    - name: AMale_Body_Head_old
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AMale_Body_Torso
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AFemale_Body_Torso
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Torso_Clothes3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Legs_Lightarmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Torso_Lightarmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Head_Lightarmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 20.454329, y: 21.40378, z: 21.40378}
+    - name: Hands_Lightarmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Feet_Lightarmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_Lightarmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Torso_Lightarmor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Feet_Clothes3Boots
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_Clothes3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Torso_Clothes3
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Hands_Gloves1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_Robe1
+      parentName: Human(Clone)
+      position: {x: -0, y: 1.9108174, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 33.895664, y: 33.895664, z: 33.895664}
+    - name: Male_Head_Hood1
+      parentName: Human(Clone)
+      position: {x: -0, y: 2.900246, z: -0.060316246}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Torso_Robe1
+      parentName: Human(Clone)
+      position: {x: -0, y: 1.9011847, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Feet_Armor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 215.45267, y: 215.45267, z: 215.45267}
+    - name: Hand_Main_Pickaxe
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Legs_Prospector
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Torso_Prospector
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_Prospector
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Torso_Prospector
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Head_Prospector
+      parentName: Human(Clone)
+      position: {x: -0, y: 3.2827692, z: -0.078131326}
+      rotation: {x: -0.72341156, y: 3.6631363e-18, z: -3.663131e-18, w: 0.69041705}
+      scale: {x: 18.129128, y: 18.129128, z: 18.129128}
+    - name: Female_Torso_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 209.5283, y: 209.5283, z: 209.5283}
+    - name: Female_Feet_Boots1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 210.01952, y: 210.01952, z: 210.01952}
+    - name: Female_Legs_LeatherPants
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Torso_LeatherVest
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Feet_Boots1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 210.01952, y: 210.01952, z: 210.01952}
+    - name: Male_Feet_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 209.5283, y: 209.5283, z: 209.5283}
+    - name: AFemale_Body_Feet
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AFemale_Body_Legs
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AFemale_Body_Hand
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AFemale_Body_Torso_old
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AMale_Body_Feet
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AMale_Body_Legs
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AMale_Body_Hand
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: AMale_Body_Torso_old
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 209.5283, y: 209.5283, z: 209.5283}
+    - name: Male_Torso_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 209.5283, y: 209.5283, z: 209.5283}
+    - name: Hands_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 209.5283, y: 209.5283, z: 209.5283}
+    - name: Head_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 209.5283, y: 209.5283, z: 209.5283}
+    - name: Hand_Main_Longsword
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -2.0807127e-14, y: 1, z: -0.00000008146034, w: -0.00000019470718}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Hand_Off_Armor1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 52.194004, y: 52.194004, z: 52.193993}
+    - name: Male_Torso_Gamberson
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 210.01952, y: 210.01952, z: 210.01952}
+    - name: Male_Legs_Gamberson
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 210.01952, y: 210.01952, z: 210.01952}
+    - name: Head_Helmet1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: -0.062679864}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 207.57477, y: 207.57477, z: 207.57477}
+    - name: Head_Helmet2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 207.57477, y: 207.57477, z: 207.57477}
+    - name: Male_Hair_1
+      parentName: Human(Clone)
+      position: {x: 3.654144e-11, y: 3.1657627, z: -0.07769797}
+      rotation: {x: -0.000000053385076, y: 0.7071068, z: 0.70710677, w: 0.00000005338508}
+      scale: {x: 111.492325, y: 111.492325, z: 111.492325}
+    - name: Male_Hair_2
+      parentName: Human(Clone)
+      position: {x: 4.91463e-10, y: 3.1814435, z: -0.06703358}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 111.12803, y: 111.12803, z: 111.12803}
+    - name: Eyebrow_1
+      parentName: Human(Clone)
+      position: {x: 0.00014122995, y: 3.2964396, z: 0.11746453}
+      rotation: {x: -0.0000001947072, y: -0.000000081460335, z: 1, w: 0.000000043711374}
+      scale: {x: 0.68233174, y: 0.68233174, z: 0.68233174}
+    - name: Male_Torso_LeatherVest
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_LeatherPants
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Female_Hair_1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.000000053385076, y: 0.7071068, z: 0.70710677, w: 0.00000005338508}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Hand_Main_Spear
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.440648, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 42.868553, y: 42.868553, z: 42.868553}
+    - name: Hand_Main_PoleAxe
+      parentName: Human(Clone)
+      position: {x: -0, y: 0.440648, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 42.868553, y: 42.868553, z: 42.868553}
+    - name: Hand_Off_Bow
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Torso_Armor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 215.45267, y: 215.45267, z: 215.45267}
+    - name: Male_Legs_Armor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 215.45267, y: 215.45267, z: 215.45267}
+    - name: Hands_Armor2
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 215.45267, y: 215.45267, z: 215.45267}
+    - name: Male_Feet_Prospector
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    - name: Male_Legs_Tabard1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 204.81367, y: 204.81367, z: 204.81367}
+    - name: Male_Torso_Tabard1
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 204.81367, y: 204.81367, z: 204.81367}
+    - name: Male_Feet_TabardBoots
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 204.81367, y: 204.81367, z: 204.81367}
+    - name: Back_CapeLace
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: Back_CapeLaceHood
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: AMale_Body_Neck
+      parentName: Human(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 21.40378, y: 21.40378, z: 21.40378}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 3
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
