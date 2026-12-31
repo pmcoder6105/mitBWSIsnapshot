@@ -1,5 +1,9 @@
 # Dead or Alive?
 
+## Why the commit history is short
+
+We built this project in a repository tied to temporary MIT-affiliated email accounts, which were deactivated when BWSI ended. I moved the latest version here, so this snapshot doesn't show our original commits.
+
 **A zombie rescue game that tests when people stop trusting a biased AI.**
 
 My team built this at the MIT Beaver Works Summer Institute (BWSI). You drive an ambulance through fog so thick that you can't tell who is on the road. An AI tells you what it sees, but we trained it on flawed data. You can take its word, or spend 30 minutes of your 12-hour shift wiping the windshield to check.
@@ -122,7 +126,3 @@ Add `-l my_log.csv` to save your decisions. On Linux, install Tkinter with `sudo
 - **Rob Seater, MIT:** mentor
 
 We started from BWSI's base game and image generator, then added the biased datasets, fog, new scoring, and player logs. The Unity scenes use ready-made asset packs: Tiny Toony City, Free Low Poly Modular Character Pack, MedievalFantasyHD, and Free Stylized Hand-Painted Skybox. After the program, I used Claude (AI) to help run the mirror test, analyze the logs, and draft this README.
-
-## Why the commit history is short
-
-We built this project in a repository tied to temporary MIT-affiliated email accounts, which were deactivated when BWSI ended. I moved the latest version here, so this snapshot doesn't show our original commits.
